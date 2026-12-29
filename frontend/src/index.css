@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    overflow-x: hidden;
+  }
+
+  body {
+    background-color: #FAF9F6;
+    color: #20211F;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  html.dark body {
+    background-color: #141513;
+    color: #F2F1EC;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #687B63;
+    outline-offset: 2px;
+  }
+
+  html.dark *:focus-visible {
+    outline-color: #82997B;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Subtle custom scrollbar for editorial feel */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D6D5CE;
+  border-radius: 9999px;
+}
+
+html.dark ::-webkit-scrollbar-thumb {
+  background: #33352E;
+}
