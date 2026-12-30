@@ -39,17 +39,17 @@ export default function ConfirmModal({
       onClick={onClose}
     >
       <div
-        className="w-full max-w-md rounded-2xl border border-[#EAE9E4] bg-[#FFFFFF] p-6 shadow-elevated dark:border-[#2B2C27] dark:bg-[#1C1D1A]"
+        className="w-full max-w-md rounded-2xl border border-[#DDDCD4] bg-[#FFFFFF] p-6 shadow-elevated dark:border-[#2F312B] dark:bg-[#1C1D1A]"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-start justify-between gap-4">
           <div className="flex items-center gap-3">
-            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#FDF6EC] text-[#D69B54] dark:bg-[#2D2418] dark:text-[#E0A862]">
+            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#FDF6EC] text-[#C98A3F] dark:bg-[#2D2418] dark:text-[#E0A862]">
               <AlertTriangle className="h-4 w-4" />
             </span>
             <h3
               id="modal-title"
-              className="font-serif text-lg font-medium text-[#20211F] dark:text-[#F2F1EC]"
+              className="font-serif text-lg font-medium text-[#1D1E1C] dark:text-[#F4F3EE]"
             >
               {title}
             </h3>
@@ -58,14 +58,14 @@ export default function ConfirmModal({
             type="button"
             onClick={onClose}
             aria-label="Close modal"
-            className="rounded-lg p-1 text-[#777873] transition-colors hover:bg-[#FAF9F6] hover:text-[#20211F] dark:text-[#9D9E96] dark:hover:bg-[#252622] dark:hover:text-[#F2F1EC]"
+            className="rounded-lg p-1 text-[#5C5E58] transition-colors hover:bg-[#FAF9F6] hover:text-[#1D1E1C] dark:text-[#B0B2A9] dark:hover:bg-[#252622] dark:hover:text-[#F4F3EE]"
           >
             <X className="h-4 w-4" />
           </button>
         </div>
 
         {description && (
-          <p className="mt-3 text-sm leading-relaxed text-[#777873] dark:text-[#9D9E96]">
+          <p className="mt-3 text-sm leading-relaxed text-[#5C5E58] dark:text-[#B0B2A9]">
             {description}
           </p>
         )}
