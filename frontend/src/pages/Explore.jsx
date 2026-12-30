@@ -178,19 +178,19 @@ export default function Explore() {
   return (
     <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14 lg:px-8">
       {/* Top section */}
-      <div className="flex flex-col justify-between gap-4 border-b border-[#EAE9E4] pb-8 dark:border-[#2B2C27] sm:flex-row sm:items-end">
+      <div className="flex flex-col justify-between gap-4 border-b border-[#DDDCD4] pb-8 dark:border-[#2F312B] sm:flex-row sm:items-end">
         <div>
-          <h1 className="font-serif text-3xl font-medium tracking-[-0.015em] text-[#20211F] dark:text-[#F2F1EC] sm:text-4xl">
+          <h1 className="font-serif text-3xl font-medium tracking-[-0.015em] text-[#1D1E1C] dark:text-[#F4F3EE] sm:text-4xl">
             Explore Stories
           </h1>
-          <p className="mt-2 text-base text-[#777873] dark:text-[#9D9E96]">
+          <p className="mt-2 text-base text-[#5C5E58] dark:text-[#B0B2A9]">
             Real situations. Different perspectives. Anonymous voices.
           </p>
         </div>
 
         <Link
           to="/share"
-          className="inline-flex shrink-0 items-center justify-center gap-2 rounded-[10px] bg-[#687B63] px-4 py-2.5 text-sm font-medium text-[#FFFFFF] transition-colors hover:bg-[#576852] dark:bg-[#82997B] dark:text-[#141513] dark:hover:bg-[#93AA8C]"
+          className="inline-flex shrink-0 items-center justify-center gap-2 rounded-[10px] bg-[#4E6249] px-4 py-2.5 text-sm font-semibold text-[#FFFFFF] shadow-subtle transition-colors hover:bg-[#3F503B] dark:bg-[#8FA888] dark:text-[#141513] dark:hover:bg-[#A3BA9C]"
         >
           <Plus className="h-4 w-4" />
           <span>Ask a Question</span>
@@ -211,14 +211,14 @@ export default function Explore() {
               Filter by category
             </label>
             <SlidersHorizontal
-              className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[#777873] dark:text-[#9D9E96]"
+              className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[#5C5E58] dark:text-[#B0B2A9]"
               aria-hidden="true"
             />
             <select
               id="category-filter"
               value={selectedCategory}
               onChange={(e) => handleCategoryChange(e.target.value)}
-              className="w-full appearance-none rounded-xl border border-[#EAE9E4] bg-[#FFFFFF] py-2.5 pl-10 pr-8 text-sm text-[#20211F] transition-colors focus:border-[#687B63] focus:outline-none dark:border-[#2B2C27] dark:bg-[#1C1D1A] dark:text-[#F2F1EC] dark:focus:border-[#82997B]"
+              className="w-full appearance-none rounded-xl border border-[#DDDCD4] bg-[#FFFFFF] py-2.5 pl-10 pr-8 text-sm text-[#1D1E1C] transition-colors focus:border-[#4E6249] focus:outline-none dark:border-[#2F312B] dark:bg-[#1C1D1A] dark:text-[#F4F3EE] dark:focus:border-[#8FA888]"
             >
               <option value="all">All Categories</option>
               {CATEGORIES.map((cat) => (
