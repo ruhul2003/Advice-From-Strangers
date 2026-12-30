@@ -4,18 +4,18 @@ import { CATEGORIES } from '../data/categories';
 
 export default function Footer() {
   return (
-    <footer className="border-t border-[#EAE9E4] bg-[#FAF9F6] dark:border-[#2B2C27] dark:bg-[#141513]">
+    <footer className="border-t border-[#DDDCD4] bg-[#FAF9F6] dark:border-[#2F312B] dark:bg-[#141513]">
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
         <div className="grid gap-10 md:grid-cols-12">
           <div className="md:col-span-5">
             <Link to="/" className="inline-block">
               <BrandLogo />
             </Link>
-            <p className="mt-4 max-w-sm text-sm leading-relaxed text-[#777873] dark:text-[#9D9E96]">
+            <p className="mt-4 max-w-sm text-sm leading-relaxed text-[#5C5E58] dark:text-[#B0B2A9]">
               Sometimes, strangers give the best advice. A quiet space for honest questions,
               empathy, and thoughtful perspectives without profiles or popularity contests.
             </p>
-            <p className="mt-4 rounded-xl border border-[#EAE9E4] bg-[#FFFFFF] px-3.5 py-2.5 text-xs leading-relaxed text-[#777873] dark:border-[#2B2C27] dark:bg-[#1C1D1A] dark:text-[#9D9E96]">
+            <p className="mt-4 rounded-xl border border-[#DDDCD4] bg-[#FFFFFF] px-3.5 py-2.5 text-xs leading-relaxed text-[#5C5E58] dark:border-[#2F312B] dark:bg-[#1C1D1A] dark:text-[#B0B2A9]">
               Demo transparency: Preloaded stories and stats are illustrative samples. Your own
               stories, advice, votes, and bookmarks are saved privately in your browser&apos;s
               local storage.
