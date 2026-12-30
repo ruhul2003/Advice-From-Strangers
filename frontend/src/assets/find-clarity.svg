@@ -1,0 +1,13 @@
+<svg viewBox="0 0 480 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Anonymous person finding clarity by morning window light">
+  <rect width="480" height="320" fill="#F5F3EE" />
+  <!-- Soft window arch -->
+  <path d="M160 248V122C160 77.8172 195.817 42 240 42C284.183 42 320 77.8172 320 122V248H160Z" fill="#E7ECE2" stroke="#C8D2C3" stroke-width="1.5" />
+  <!-- Horizon & calm sun -->
+  <circle cx="240" cy="116" r="24" fill="#FFFFFF" stroke="#4E6249" stroke-width="1.5" />
+  <path d="M161 186C190 174 220 174 240 182C260 190 290 188 319 178" stroke="#4E6249" stroke-width="1.4" stroke-linecap="round" />
+  <!-- Anonymous back-turned figure silhouette -->
+  <circle cx="240" cy="166" r="20" fill="#1D1E1C" />
+  <path d="M196 248C198 214 214 196 240 196C266 196 282 214 284 248H196Z" fill="#1D1E1C" />
+  <!-- Ground hairline -->
+  <path d="M72 248H408" stroke="#D9D7CE" stroke-width="1.5" stroke-linecap="round" />
+</svg>
