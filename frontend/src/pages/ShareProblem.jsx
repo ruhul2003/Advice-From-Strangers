@@ -121,22 +121,22 @@ export default function ShareProblem() {
       </Link>
 
       <header className="mt-6">
-        <h1 className="font-serif text-3xl font-medium tracking-[-0.02em] text-[#20211F] dark:text-[#F2F1EC] sm:text-4xl">
+        <h1 className="font-serif text-3xl font-medium tracking-[-0.02em] text-[#1D1E1C] dark:text-[#F4F3EE] sm:text-4xl">
           What&apos;s on your mind?
         </h1>
-        <p className="mt-2.5 text-base text-[#777873] dark:text-[#9D9E96]">
+        <p className="mt-2.5 text-base text-[#5C5E58] dark:text-[#B0B2A9]">
           You can share anything. Your identity stays private.
         </p>
       </header>
 
       <form onSubmit={handleSubmit} noValidate className="mt-10 space-y-8">
         {/* Section 1: Category */}
-        <section className="rounded-2xl border border-[#EAE9E4] bg-[#FFFFFF] p-6 dark:border-[#2B2C27] dark:bg-[#1C1D1A]">
+        <section className="rounded-2xl border border-[#DDDCD4] bg-[#FFFFFF] p-6 shadow-subtle dark:border-[#2F312B] dark:bg-[#1C1D1A]">
           <div className="flex items-baseline justify-between gap-2">
-            <label className="text-sm font-semibold text-[#20211F] dark:text-[#F2F1EC]">
+            <label className="text-sm font-semibold text-[#1D1E1C] dark:text-[#F4F3EE]">
               1. Select a category
             </label>
-            <span className="text-xs text-[#777873] dark:text-[#9D9E96]">Required</span>
+            <span className="text-xs font-medium text-[#5C5E58] dark:text-[#B0B2A9]">Required</span>
           </div>
 
           <div className="mt-4 grid grid-cols-2 gap-2.5 sm:grid-cols-4">
