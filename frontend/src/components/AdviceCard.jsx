@@ -42,10 +42,10 @@ export default function AdviceCard({
 
   return (
     <article
-      className={`rounded-[14px] border bg-[#FFFFFF] p-5 transition-colors dark:bg-[#1C1D1A] sm:p-6 ${
+      className={`rounded-[14px] border bg-[#FFFFFF] p-5 shadow-subtle transition-colors dark:bg-[#1C1D1A] sm:p-6 ${
         isMostHelpful
-          ? 'border-[#687B63]/45 dark:border-[#82997B]/45'
-          : 'border-[#EAE9E4] dark:border-[#2B2C27]'
+          ? 'border-[#4E6249]/55 dark:border-[#8FA888]/55'
+          : 'border-[#DDDCD4] dark:border-[#2F312B]'
       }`}
     >
       <div className="flex flex-wrap items-center justify-between gap-3">
@@ -53,36 +53,36 @@ export default function AdviceCard({
           <AnonymousAvatar alias={response.authorAlias} size="md" />
           <div>
             <div className="flex flex-wrap items-center gap-2">
-              <span className="text-sm font-medium text-[#20211F] dark:text-[#F2F1EC]">
+              <span className="text-sm font-semibold text-[#1D1E1C] dark:text-[#F4F3EE]">
                 {response.authorAlias}
               </span>
               {response.isLocalUserResponse && (
-                <span className="rounded-full border border-[#EAE9E4] px-2 py-0.5 text-[11px] font-medium text-[#777873] dark:border-[#2B2C27] dark:text-[#9D9E96]">
+                <span className="rounded-full border border-[#DDDCD4] px-2 py-0.5 text-[11px] font-medium text-[#5C5E58] dark:border-[#2F312B] dark:text-[#B0B2A9]">
                   Your reply · local
                 </span>
               )}
             </div>
-            <p className="text-xs text-[#777873] dark:text-[#9D9E96]">
+            <p className="text-xs text-[#5C5E58] dark:text-[#B0B2A9]">
               {formatRelativeTime(response.createdAt)}
             </p>
           </div>
         </div>
 
         {isMostHelpful && (
-          <span className="inline-flex items-center gap-1.5 rounded-full bg-[#EEF1EA] px-3 py-1 text-xs font-medium text-[#556750] dark:bg-[#242922] dark:text-[#9DB496]">
-            <Award className="h-3.5 w-3.5" strokeWidth={1.8} />
+          <span className="inline-flex items-center gap-1.5 rounded-full bg-[#E7ECE2] px-3 py-1 text-xs font-semibold text-[#465941] dark:bg-[#272D25] dark:text-[#A5BF9E]">
+            <Award className="h-3.5 w-3.5" strokeWidth={1.85} />
             Most Helpful
           </span>
         )}
       </div>
 
-      <div className="mt-4 space-y-3 text-[15px] leading-[1.7] text-[#20211F]/90 dark:text-[#F2F1EC]/90">
+      <div className="mt-4 space-y-3 text-[15px] leading-[1.7] text-[#1D1E1C]/90 dark:text-[#F4F3EE]/90">
         {paragraphs.map((para, idx) => (
           <p key={idx}>{para}</p>
         ))}
       </div>
 
-      <div className="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-[#EAE9E4]/70 pt-3.5 dark:border-[#2B2C27]/70">
+      <div className="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-[#EAE9E4] pt-3.5 dark:border-[#2B2C27]">
         <div className="flex items-center gap-2">
           <button
             type="button"
@@ -90,13 +90,13 @@ export default function AdviceCard({
             aria-pressed={hasVoted}
             className={`inline-flex items-center gap-1.5 rounded-[10px] border px-3 py-1.5 text-xs font-medium transition-colors ${
               hasVoted
-                ? 'border-[#687B63]/40 bg-[#EEF1EA] text-[#556750] dark:border-[#82997B]/40 dark:bg-[#242922] dark:text-[#9DB496]'
-                : 'border-[#EAE9E4] bg-transparent text-[#777873] hover:border-[#D5D4CD] hover:text-[#20211F] dark:border-[#2B2C27] dark:text-[#9D9E96] dark:hover:border-[#3A3C35] dark:hover:text-[#F2F1EC]'
+                ? 'border-[#4E6249]/45 bg-[#E7ECE2] text-[#465941] dark:border-[#8FA888]/45 dark:bg-[#272D25] dark:text-[#A5BF9E]'
+                : 'border-[#DDDCD4] bg-transparent text-[#5C5E58] hover:border-[#C5C4BA] hover:text-[#1D1E1C] dark:border-[#2F312B] dark:text-[#B0B2A9] dark:hover:border-[#42453C] dark:hover:text-[#F4F3EE]'
             }`}
           >
-            <ThumbsUp className="h-3.5 w-3.5" strokeWidth={1.75} />
+            <ThumbsUp className="h-3.5 w-3.5" strokeWidth={1.85} />
             <span>Helpful</span>
-            <span className="ml-0.5 tabular-nums opacity-85">{response.helpfulVotes}</span>
+            <span className="ml-0.5 tabular-nums opacity-90">{response.helpfulVotes}</span>
           </button>
 
           <button
@@ -105,9 +105,9 @@ export default function AdviceCard({
               setIsReplying((prev) => !prev);
               setReplyError('');
             }}
-            className="inline-flex items-center gap-1.5 rounded-[10px] px-2.5 py-1.5 text-xs font-medium text-[#777873] transition-colors hover:bg-[#FAF9F6] hover:text-[#20211F] dark:text-[#9D9E96] dark:hover:bg-[#242521] dark:hover:text-[#F2F1EC]"
+            className="inline-flex items-center gap-1.5 rounded-[10px] px-2.5 py-1.5 text-xs font-medium text-[#5C5E58] transition-colors hover:bg-[#FAF9F6] hover:text-[#1D1E1C] dark:text-[#B0B2A9] dark:hover:bg-[#242521] dark:hover:text-[#F4F3EE]"
           >
-            <CornerDownRight className="h-3.5 w-3.5" strokeWidth={1.75} />
+            <CornerDownRight className="h-3.5 w-3.5" strokeWidth={1.85} />
             <span>Reply</span>
           </button>
         </div>
@@ -118,8 +118,8 @@ export default function AdviceCard({
           onClick={() => onRequestReport(response.id, 'response')}
           className={`inline-flex items-center gap-1 rounded-lg px-2 py-1 text-xs transition-colors ${
             isReported
-              ? 'cursor-default text-[#D69B54]'
-              : 'text-[#777873]/80 hover:text-[#D69B54] dark:text-[#9D9E96]/80 dark:hover:text-[#E0A862]'
+              ? 'cursor-default text-[#C98A3F]'
+              : 'text-[#5C5E58] hover:text-[#C98A3F] dark:text-[#B0B2A9] dark:hover:text-[#E0A862]'
           }`}
         >
           <Flag className="h-3 w-3" strokeWidth={1.75} />
