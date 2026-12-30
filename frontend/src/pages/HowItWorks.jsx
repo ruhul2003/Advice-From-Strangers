@@ -9,6 +9,7 @@ import {
   Check,
   Minus,
 } from 'lucide-react';
+import strangersHelpingImg from '../assets/strangers-helping.jpg';
 
 export default function HowItWorks() {
   return (
@@ -26,6 +27,17 @@ export default function HowItWorks() {
           too close to home—or when you simply need a calm, grounded perspective from
           someone outside your circle.
         </p>
+
+        <figure className="mt-8 overflow-hidden rounded-2xl border border-[#EAE9E4] bg-[#FFFFFF] dark:border-[#2B2C27] dark:bg-[#1C1D1A]">
+          <img
+            src={strangersHelpingImg}
+            alt="Two anonymous strangers sharing support via a folded note across a wooden table, faces unseen"
+            className="h-60 w-full object-cover sm:h-72"
+          />
+          <figcaption className="border-t border-[#EAE9E4] px-4 py-2.5 text-xs text-[#777873] dark:border-[#2B2C27] dark:text-[#9D9E96]">
+            A quiet exchange without names or judgment—just real people helping one another.
+          </figcaption>
+        </figure>
       </header>
 
       {/* Editorial sections */}
