@@ -1,8 +1,8 @@
 const AVATAR_TONES = [
-  { bg: 'bg-[#EEF1EA] dark:bg-[#242922]', text: 'text-[#556750] dark:text-[#98AF91]' },
-  { bg: 'bg-[#F2EFE9] dark:bg-[#282520]', text: 'text-[#6D6457] dark:text-[#B9B0A2]' },
-  { bg: 'bg-[#ECEFF0] dark:bg-[#222628]', text: 'text-[#526066] dark:text-[#9AAAB0]' },
-  { bg: 'bg-[#F4EEE8] dark:bg-[#2A241E]', text: 'text-[#7A614A] dark:text-[#C4A88E]' },
+  { bg: 'bg-[#E7ECE2] dark:bg-[#272D25]', text: 'text-[#465941] dark:text-[#A5BF9E]' },
+  { bg: 'bg-[#F0ECE4] dark:bg-[#2A2620]', text: 'text-[#5A5246] dark:text-[#C5BBA9]' },
+  { bg: 'bg-[#E8ECEE] dark:bg-[#24282A]', text: 'text-[#445259] dark:text-[#A5B6BD]' },
+  { bg: 'bg-[#F3ECE5] dark:bg-[#2C251F]', text: 'text-[#6B533D] dark:text-[#CEB399]' },
 ];
 
 export default function AnonymousAvatar({ alias = 'Anonymous', size = 'md' }) {
