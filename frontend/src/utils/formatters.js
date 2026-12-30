@@ -57,3 +57,12 @@ export function generateStrangerAlias() {
   const num = Math.floor(100 + Math.random() * 899);
   return `Stranger #${num}`;
 }
+
+/**
+ * Estimate reading time in minutes for a story description.
+ */
+export function estimateReadingTime(text = '') {
+  const words = text.trim().split(/\s+/).filter(Boolean).length;
+  const minutes = Math.max(1, Math.ceil(words / 180));
+  return `${minutes} min read`;
+}
