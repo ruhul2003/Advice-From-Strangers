@@ -19,6 +19,7 @@ import ConfirmModal from '../components/ConfirmModal';
 import EmptyState from '../components/EmptyState';
 import {
   countTotalResponses,
+  estimateReadingTime,
   formatFullDate,
   formatRelativeTime,
 } from '../utils/formatters';
@@ -217,8 +218,8 @@ export default function DiscussionDetails() {
           {discussion.title}
         </h1>
 
-        <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1.5 text-xs text-[#777873] dark:text-[#9D9E96]">
-          <span className="font-medium text-[#20211F] dark:text-[#F2F1EC]">
+        <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1.5 text-xs text-[#5C5E58] dark:text-[#B0B2A9]">
+          <span className="font-semibold text-[#1D1E1C] dark:text-[#F4F3EE]">
             {discussion.authorAlias}
           </span>
           <span aria-hidden="true">·</span>
@@ -226,8 +227,10 @@ export default function DiscussionDetails() {
             {formatRelativeTime(discussion.createdAt)} ({formatFullDate(discussion.createdAt)})
           </time>
           <span aria-hidden="true">·</span>
+          <span>{estimateReadingTime(discussion.description)}</span>
+          <span aria-hidden="true">·</span>
           <span className="inline-flex items-center gap-1">
-            <Eye className="h-3.5 w-3.5" />
+            <Eye className="h-3.5 w-3.5 text-[#4E6249] dark:text-[#98B291]" />
             {discussion.views} views
           </span>
         </div>
