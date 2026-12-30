@@ -10,7 +10,7 @@ export default function ThemeToggle({ showLabel = false, className = '' }) {
       type="button"
       onClick={toggleTheme}
       aria-label={isDark ? 'Switch to light theme' : 'Switch to dark theme'}
-      className={`inline-flex items-center justify-center gap-2 rounded-[10px] border border-[#EAE9E4] bg-[#FFFFFF] px-2.5 py-2 text-xs font-medium text-[#777873] transition-colors hover:border-[#D5D4CD] hover:text-[#20211F] dark:border-[#2B2C27] dark:bg-[#1C1D1A] dark:text-[#9D9E96] dark:hover:border-[#3A3C35] dark:hover:text-[#F2F1EC] ${className}`}
+      className={`inline-flex items-center justify-center gap-2 rounded-[10px] border border-[#DDDCD4] bg-[#FFFFFF] px-2.5 py-2 text-xs font-medium text-[#5C5E58] transition-colors hover:border-[#4E6249] hover:text-[#1D1E1C] dark:border-[#2F312B] dark:bg-[#1C1D1A] dark:text-[#B0B2A9] dark:hover:border-[#8FA888] dark:hover:text-[#F4F3EE] ${className}`}
     >
       {isDark ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
       {showLabel && <span>{isDark ? 'Light mode' : 'Dark mode'}</span>}
