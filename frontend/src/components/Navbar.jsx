@@ -89,15 +89,15 @@ export default function Navbar() {
           {/* Left: Brand */}
           <Link
             to="/"
-            className="flex shrink-0 items-center rounded-lg focus-visible:outline-offset-4"
+            className="flex min-w-0 items-center rounded-lg focus-visible:outline-offset-4"
             aria-label="Advice From Strangers home"
           >
             <span className="hidden sm:inline-flex">
               <BrandLogo />
             </span>
-            <span className="inline-flex items-center gap-2 sm:hidden">
+            <span className="inline-flex min-w-0 items-center gap-2 sm:hidden">
               <BrandLogo compact />
-              <span className="font-serif text-[15px] font-medium text-[#20211F] dark:text-[#F2F1EC]">
+              <span className="truncate font-serif text-[14px] font-medium text-[#1D1E1C] dark:text-[#F4F3EE] min-[375px]:text-[15px]">
                 Advice From Strangers
               </span>
             </span>
@@ -116,8 +116,8 @@ export default function Navbar() {
                 className={({ isActive }) =>
                   `rounded-[10px] px-3.5 py-2 text-sm font-medium transition-colors ${
                     isActive
-                      ? 'bg-[#EEF1EA] text-[#20211F] dark:bg-[#242922] dark:text-[#F2F1EC]'
-                      : 'text-[#777873] hover:bg-[#FFFFFF]/80 hover:text-[#20211F] dark:text-[#9D9E96] dark:hover:bg-[#1C1D1A] dark:hover:text-[#F2F1EC]'
+                      ? 'bg-[#E7ECE2] text-[#1D1E1C] dark:bg-[#272D25] dark:text-[#F4F3EE]'
+                      : 'text-[#5C5E58] hover:bg-[#FFFFFF]/80 hover:text-[#1D1E1C] dark:text-[#B0B2A9] dark:hover:bg-[#1C1D1A] dark:hover:text-[#F4F3EE]'
                   }`
                 }
               >
@@ -142,7 +142,7 @@ export default function Navbar() {
             {/* Primary CTA */}
             <Link
               to="/share"
-              className="inline-flex items-center justify-center rounded-[10px] bg-[#687B63] px-3.5 py-2 text-xs font-medium text-[#FFFFFF] transition-colors hover:bg-[#576852] dark:bg-[#82997B] dark:text-[#141513] dark:hover:bg-[#93AA8C] sm:px-4 sm:text-sm"
+              className="inline-flex items-center justify-center rounded-[10px] bg-[#4E6249] px-3.5 py-2 text-xs font-semibold text-[#FFFFFF] shadow-subtle transition-colors hover:bg-[#3F503B] dark:bg-[#8FA888] dark:text-[#141513] dark:hover:bg-[#A3BA9C] sm:px-4 sm:text-sm"
             >
               <span className="hidden sm:inline">Share Your Problem</span>
               <span className="sm:hidden">Share</span>
