@@ -111,32 +111,32 @@ export default function ShareProblem() {
   const selectedCategoryObj = CATEGORY_MAP[category];
 
   return (
-    <div className="mx-auto max-w-3xl px-4 py-10 sm:px-6 sm:py-16 lg:px-8">
+    <div className="mx-auto max-w-5xl px-4 py-10 sm:px-8 sm:py-16 lg:px-12">
       <Link
         to="/explore"
-        className="inline-flex items-center gap-1.5 text-sm font-medium text-[#777873] transition-colors hover:text-[#20211F] dark:text-[#9D9E96] dark:hover:text-[#F2F1EC]"
+        className="inline-flex items-center gap-1.5 text-sm font-medium text-[#5E516E] transition-colors hover:text-[#30263A] dark:text-[#C4B9D2] dark:hover:text-[#F7F5FA]"
       >
         <ArrowLeft className="h-4 w-4" />
         <span>Back to stories</span>
       </Link>
 
       <header className="mt-6">
-        <h1 className="font-serif text-3xl font-medium tracking-[-0.02em] text-[#1D1E1C] dark:text-[#F4F3EE] sm:text-4xl">
+        <h1 className="font-serif text-3xl font-semibold tracking-[-0.02em] text-[#30263A] dark:text-[#F7F5FA] sm:text-4xl">
           What&apos;s on your mind?
         </h1>
-        <p className="mt-2.5 text-base text-[#5C5E58] dark:text-[#B0B2A9]">
+        <p className="mt-2.5 text-base text-[#5E516E] dark:text-[#C4B9D2]">
           You can share anything. Your identity stays private.
         </p>
       </header>
 
       <form onSubmit={handleSubmit} noValidate className="mt-10 space-y-8">
         {/* Section 1: Category */}
-        <section className="rounded-2xl border border-[#DDDCD4] bg-[#FFFFFF] p-6 shadow-subtle dark:border-[#2F312B] dark:bg-[#1C1D1A]">
+        <section className="rounded-2xl border border-[#E2DCEB] bg-[#FFFFFF] p-6 shadow-subtle dark:border-[#382D44] dark:bg-[#221B2B]">
           <div className="flex items-baseline justify-between gap-2">
-            <label className="text-sm font-semibold text-[#1D1E1C] dark:text-[#F4F3EE]">
+            <label className="text-sm font-semibold text-[#30263A] dark:text-[#F7F5FA]">
               1. Select a category
             </label>
-            <span className="text-xs font-medium text-[#5C5E58] dark:text-[#B0B2A9]">Required</span>
+            <span className="text-xs font-medium text-[#5E516E] dark:text-[#C4B9D2]">Required</span>
           </div>
 
           <div className="mt-4 grid grid-cols-2 gap-2.5 sm:grid-cols-4">
@@ -153,34 +153,34 @@ export default function ShareProblem() {
                   aria-pressed={isSelected}
                   className={`flex items-center justify-between rounded-xl border px-3.5 py-2.5 text-left text-xs font-medium transition-colors sm:text-sm ${
                     isSelected
-                      ? 'border-[#687B63] bg-[#EEF1EA] text-[#20211F] dark:border-[#82997B] dark:bg-[#242922] dark:text-[#F2F1EC]'
-                      : 'border-[#EAE9E4] bg-[#FAF9F6]/60 text-[#777873] hover:border-[#D5D4CD] hover:text-[#20211F] dark:border-[#2B2C27] dark:bg-[#141513]/60 dark:text-[#9D9E96] dark:hover:text-[#F2F1EC]'
+                      ? 'border-[#30263A] bg-[#EAE5F0] text-[#30263A] dark:border-[#B5A3CC] dark:bg-[#30263A] dark:text-[#B5A3CC]'
+                      : 'border-[#E2DCEB] bg-[#F7F5FA]/70 text-[#5E516E] hover:border-[#C5B9D4] hover:text-[#30263A] dark:border-[#382D44] dark:bg-[#18131E]/70 dark:text-[#C4B9D2] dark:hover:text-[#F7F5FA]'
                   }`}
                 >
                   <span className="truncate">{cat.name}</span>
                   {isSelected && (
-                    <Check className="ml-1.5 h-3.5 w-3.5 shrink-0 text-[#687B63] dark:text-[#82997B]" />
+                    <Check className="ml-1.5 h-3.5 w-3.5 shrink-0 text-[#30263A] dark:text-[#B5A3CC]" />
                   )}
                 </button>
               );
             })}
           </div>
           {errors.category && (
-            <p className="mt-2.5 text-xs font-medium text-[#D69B54]">{errors.category}</p>
+            <p className="mt-2.5 text-xs font-medium text-[#88769F] dark:text-[#B5A3CC]">{errors.category}</p>
           )}
         </section>
 
         {/* Section 2 & 3: Title + Description */}
-        <section className="space-y-6 rounded-2xl border border-[#EAE9E4] bg-[#FFFFFF] p-6 dark:border-[#2B2C27] dark:bg-[#1C1D1A]">
+        <section className="space-y-6 rounded-2xl border border-[#E2DCEB] bg-[#FFFFFF] p-6 shadow-subtle dark:border-[#382D44] dark:bg-[#221B2B]">
           <div>
             <div className="flex items-baseline justify-between gap-2">
               <label
                 htmlFor="problem-title"
-                className="text-sm font-semibold text-[#20211F] dark:text-[#F2F1EC]"
+                className="text-sm font-semibold text-[#30263A] dark:text-[#F7F5FA]"
               >
                 2. Question title
               </label>
-              <span className="text-xs tabular-nums text-[#777873] dark:text-[#9D9E96]">
+              <span className="text-xs tabular-nums text-[#5E516E] dark:text-[#C4B9D2]">
                 {title.length} / 140
               </span>
             </div>
@@ -194,10 +194,10 @@ export default function ShareProblem() {
                 if (errors.title) setErrors((prev) => ({ ...prev, title: '' }));
               }}
               placeholder="What's the situation you're facing?"
-              className="mt-2.5 w-full rounded-xl border border-[#EAE9E4] bg-[#FAF9F6] px-4 py-3 text-base text-[#20211F] placeholder-[#777873] transition-colors focus:border-[#687B63] focus:bg-[#FFFFFF] focus:outline-none dark:border-[#2B2C27] dark:bg-[#141513] dark:text-[#F2F1EC] dark:placeholder-[#9D9E96] dark:focus:border-[#82997B] dark:focus:bg-[#1C1D1A]"
+              className="mt-2.5 w-full rounded-xl border border-[#E2DCEB] bg-[#F7F5FA] px-4 py-3 text-base text-[#30263A] placeholder-[#5E516E] transition-colors focus:border-[#30263A] focus:bg-[#FFFFFF] focus:outline-none dark:border-[#382D44] dark:bg-[#18131E] dark:text-[#F7F5FA] dark:placeholder-[#C4B9D2] dark:focus:border-[#B5A3CC] dark:focus:bg-[#221B2B]"
             />
             {errors.title && (
-              <p className="mt-2 text-xs font-medium text-[#D69B54]">{errors.title}</p>
+              <p className="mt-2 text-xs font-medium text-[#88769F] dark:text-[#B5A3CC]">{errors.title}</p>
             )}
           </div>
 
@@ -205,11 +205,11 @@ export default function ShareProblem() {
             <div className="flex items-baseline justify-between gap-2">
               <label
                 htmlFor="problem-description"
-                className="text-sm font-semibold text-[#20211F] dark:text-[#F2F1EC]"
+                className="text-sm font-semibold text-[#30263A] dark:text-[#F7F5FA]"
               >
                 3. Detailed description
               </label>
-              <span className="text-xs tabular-nums text-[#777873] dark:text-[#9D9E96]">
+              <span className="text-xs tabular-nums text-[#5E516E] dark:text-[#C4B9D2]">
                 {description.length} / 3000
               </span>
             </div>
@@ -224,10 +224,10 @@ export default function ShareProblem() {
                   setErrors((prev) => ({ ...prev, description: '' }));
               }}
               placeholder="Tell us a little more. Share only what you're comfortable sharing..."
-              className="mt-2.5 w-full resize-y rounded-xl border border-[#EAE9E4] bg-[#FAF9F6] p-4 text-[15px] leading-relaxed text-[#20211F] placeholder-[#777873] transition-colors focus:border-[#687B63] focus:bg-[#FFFFFF] focus:outline-none dark:border-[#2B2C27] dark:bg-[#141513] dark:text-[#F2F1EC] dark:placeholder-[#9D9E96] dark:focus:border-[#82997B] dark:focus:bg-[#1C1D1A]"
+              className="mt-2.5 w-full resize-y rounded-xl border border-[#E2DCEB] bg-[#F7F5FA] p-4 text-[15px] leading-relaxed text-[#30263A] placeholder-[#5E516E] transition-colors focus:border-[#30263A] focus:bg-[#FFFFFF] focus:outline-none dark:border-[#382D44] dark:bg-[#18131E] dark:text-[#F7F5FA] dark:placeholder-[#C4B9D2] dark:focus:border-[#B5A3CC] dark:focus:bg-[#221B2B]"
             />
             {errors.description && (
-              <p className="mt-2 text-xs font-medium text-[#D69B54]">
+              <p className="mt-2 text-xs font-medium text-[#88769F] dark:text-[#B5A3CC]">
                 {errors.description}
               </p>
             )}
@@ -235,15 +235,15 @@ export default function ShareProblem() {
         </section>
 
         {/* Section 4: Optional tags */}
-        <section className="rounded-2xl border border-[#EAE9E4] bg-[#FFFFFF] p-6 dark:border-[#2B2C27] dark:bg-[#1C1D1A]">
+        <section className="rounded-2xl border border-[#E2DCEB] bg-[#FFFFFF] p-6 shadow-subtle dark:border-[#382D44] dark:bg-[#221B2B]">
           <div className="flex items-baseline justify-between gap-2">
             <label
               htmlFor="problem-tags"
-              className="text-sm font-semibold text-[#20211F] dark:text-[#F2F1EC]"
+              className="text-sm font-semibold text-[#30263A] dark:text-[#F7F5FA]"
             >
               4. Optional tags
             </label>
-            <span className="text-xs text-[#777873] dark:text-[#9D9E96]">
+            <span className="text-xs text-[#5E516E] dark:text-[#C4B9D2]">
               Up to 4 tags
             </span>
           </div>
@@ -261,13 +261,13 @@ export default function ShareProblem() {
                   ? 'Maximum 4 tags added'
                   : 'Add a tag and press Enter (e.g. boundaries)'
               }
-              className="flex-1 rounded-xl border border-[#EAE9E4] bg-[#FAF9F6] px-3.5 py-2.5 text-sm text-[#20211F] placeholder-[#777873] focus:border-[#687B63] focus:bg-[#FFFFFF] focus:outline-none disabled:opacity-60 dark:border-[#2B2C27] dark:bg-[#141513] dark:text-[#F2F1EC] dark:placeholder-[#9D9E96]"
+              className="flex-1 rounded-xl border border-[#E2DCEB] bg-[#F7F5FA] px-3.5 py-2.5 text-sm text-[#30263A] placeholder-[#5E516E] focus:border-[#30263A] focus:bg-[#FFFFFF] focus:outline-none disabled:opacity-60 dark:border-[#382D44] dark:bg-[#18131E] dark:text-[#F7F5FA] dark:placeholder-[#C4B9D2]"
             />
             <button
               type="button"
               disabled={!tagInput.trim() || tags.length >= 4}
               onClick={() => addTag(tagInput)}
-              className="inline-flex items-center gap-1 rounded-[10px] border border-[#EAE9E4] px-3.5 py-2 text-xs font-medium text-[#20211F] transition-colors hover:bg-[#FAF9F6] disabled:opacity-40 dark:border-[#2B2C27] dark:text-[#F2F1EC]"
+              className="inline-flex items-center gap-1 rounded-[10px] border border-[#E2DCEB] px-3.5 py-2 text-xs font-medium text-[#30263A] transition-colors hover:bg-[#F7F5FA] disabled:opacity-40 dark:border-[#382D44] dark:text-[#F7F5FA]"
             >
               <Plus className="h-3.5 w-3.5" />
               <span>Add</span>
@@ -279,14 +279,14 @@ export default function ShareProblem() {
               {tags.map((tag) => (
                 <span
                   key={tag}
-                  className="inline-flex items-center gap-1.5 rounded-full bg-[#EEF1EA] px-3 py-1 text-xs font-medium text-[#556750] dark:bg-[#242922] dark:text-[#9DB496]"
+                  className="inline-flex items-center gap-1.5 rounded-full bg-[#EAE5F0] px-3 py-1 text-xs font-medium text-[#30263A] dark:bg-[#30263A] dark:text-[#B5A3CC]"
                 >
                   #{tag}
                   <button
                     type="button"
                     onClick={() => removeTag(tag)}
                     aria-label={`Remove tag ${tag}`}
-                    className="rounded-full p-0.5 hover:bg-[#687B63]/20"
+                    className="rounded-full p-0.5 hover:bg-[#30263A]/15"
                   >
                     <X className="h-3 w-3" />
                   </button>
@@ -296,7 +296,7 @@ export default function ShareProblem() {
           )}
 
           <div className="mt-3 flex flex-wrap items-center gap-1.5">
-            <span className="text-xs text-[#777873] dark:text-[#9D9E96]">Suggested:</span>
+            <span className="text-xs text-[#5E516E] dark:text-[#C4B9D2]">Suggested:</span>
             {SUGGESTED_TAGS.filter((t) => !tags.includes(t))
               .slice(0, 5)
               .map((suggested) => (
@@ -305,7 +305,7 @@ export default function ShareProblem() {
                   type="button"
                   disabled={tags.length >= 4}
                   onClick={() => addTag(suggested)}
-                  className="rounded-lg border border-[#EAE9E4] px-2 py-0.5 text-[11px] text-[#777873] transition-colors hover:border-[#687B63]/50 hover:text-[#20211F] disabled:opacity-40 dark:border-[#2B2C27] dark:text-[#9D9E96] dark:hover:text-[#F2F1EC]"
+                  className="rounded-lg border border-[#E2DCEB] px-2 py-0.5 text-[11px] text-[#5E516E] transition-colors hover:border-[#30263A]/50 hover:text-[#30263A] disabled:opacity-40 dark:border-[#382D44] dark:text-[#C4B9D2] dark:hover:text-[#F7F5FA]"
                 >
                   +{suggested}
                 </button>
@@ -314,15 +314,15 @@ export default function ShareProblem() {
         </section>
 
         {/* Section 5: Anonymous confirmation & privacy note */}
-        <section className="rounded-2xl border border-[#EAE9E4] bg-[#EEF1EA]/45 p-6 dark:border-[#2B2C27] dark:bg-[#242922]/45">
+        <section className="rounded-2xl border border-[#D5CCE0] bg-[#EAE5F0]/65 p-6 dark:border-[#382D44] dark:bg-[#221B2B]">
           <div className="flex items-start gap-3">
-            <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-[#687B63] dark:text-[#82997B]" />
+            <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-[#30263A] dark:text-[#B5A3CC]" />
             <div>
-              <p className="text-sm font-medium text-[#20211F] dark:text-[#F2F1EC]">
+              <p className="text-sm font-medium text-[#30263A] dark:text-[#F7F5FA]">
                 Your real name, email address, and personal identity will never appear on your
                 public story.
               </p>
-              <p className="mt-1 text-xs leading-relaxed text-[#777873] dark:text-[#9D9E96]">
+              <p className="mt-1 text-xs leading-relaxed text-[#5E516E] dark:text-[#C4B9D2]">
                 This post will appear under your anonymous session alias ({sessionAlias}) and
                 be saved locally in this browser. Please avoid writing real names or private
                 locations inside your story.
@@ -330,7 +330,7 @@ export default function ShareProblem() {
             </div>
           </div>
 
-          <label className="mt-4 flex cursor-pointer items-start gap-3 rounded-xl border border-[#EAE9E4] bg-[#FFFFFF] p-3.5 dark:border-[#2B2C27] dark:bg-[#1C1D1A]">
+          <label className="mt-4 flex cursor-pointer items-start gap-3 rounded-xl border border-[#E2DCEB] bg-[#FFFFFF] p-3.5 dark:border-[#382D44] dark:bg-[#18131E]">
             <input
               type="checkbox"
               checked={confirmedAnonymous}
@@ -340,15 +340,15 @@ export default function ShareProblem() {
                   setErrors((prev) => ({ ...prev, confirmedAnonymous: '' }));
                 }
               }}
-              className="mt-0.5 h-4 w-4 accent-[#687B63]"
+              className="mt-0.5 h-4 w-4 accent-[#30263A] dark:accent-[#B5A3CC]"
             />
-            <span className="text-sm text-[#20211F] dark:text-[#F2F1EC]">
+            <span className="text-sm text-[#30263A] dark:text-[#F7F5FA]">
               I confirm this story does not include real names or private contact details, and
               I am ready to post anonymously.
             </span>
           </label>
           {errors.confirmedAnonymous && (
-            <p className="mt-2 text-xs font-medium text-[#D69B54]">
+            <p className="mt-2 text-xs font-medium text-[#88769F] dark:text-[#B5A3CC]">
               {errors.confirmedAnonymous}
             </p>
           )}
@@ -358,25 +358,25 @@ export default function ShareProblem() {
         {showPreview && (
           <section
             aria-label="Story preview"
-            className="rounded-2xl border border-[#687B63]/45 bg-[#FFFFFF] p-6 shadow-subtle dark:border-[#82997B]/45 dark:bg-[#1C1D1A] sm:p-8"
+            className="rounded-2xl border border-[#30263A]/45 bg-[#FFFFFF] p-6 shadow-subtle dark:border-[#B5A3CC]/45 dark:bg-[#221B2B] sm:p-8"
           >
-            <div className="flex items-center justify-between border-b border-[#EAE9E4] pb-3 dark:border-[#2B2C27]">
-              <span className="text-xs font-semibold uppercase tracking-[0.1em] text-[#687B63] dark:text-[#82997B]">
+            <div className="flex items-center justify-between border-b border-[#E2DCEB] pb-3 dark:border-[#382D44]">
+              <span className="text-xs font-semibold uppercase tracking-[0.1em] text-[#30263A] dark:text-[#B5A3CC]">
                 Preview Before Publishing
               </span>
-              <span className="text-xs text-[#777873] dark:text-[#9D9E96]">
+              <span className="text-xs text-[#5E516E] dark:text-[#C4B9D2]">
                 {sessionAlias} · Just now
               </span>
             </div>
 
             <div className="mt-4">
-              <span className="inline-flex rounded-full bg-[#EEF1EA] px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-[0.06em] text-[#556750] dark:bg-[#242922] dark:text-[#9DB496]">
+              <span className="inline-flex rounded-full bg-[#EAE5F0] px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-[0.06em] text-[#30263A] dark:bg-[#30263A] dark:text-[#B5A3CC]">
                 {selectedCategoryObj?.name}
               </span>
-              <h2 className="mt-3 font-serif text-2xl font-medium text-[#20211F] dark:text-[#F2F1EC]">
+              <h2 className="mt-3 font-serif text-2xl font-semibold text-[#30263A] dark:text-[#F7F5FA]">
                 {title.trim()}
               </h2>
-              <div className="mt-3 space-y-3 text-[15px] leading-relaxed text-[#20211F]/90 dark:text-[#F2F1EC]/90">
+              <div className="mt-3 space-y-3 text-[15px] leading-relaxed text-[#30263A]/90 dark:text-[#F7F5FA]/90">
                 {description
                   .trim()
                   .split(/\n+/)
@@ -390,7 +390,7 @@ export default function ShareProblem() {
                   {tags.map((t) => (
                     <span
                       key={t}
-                      className="rounded-lg bg-[#FAF9F6] px-2.5 py-1 text-xs text-[#777873] dark:bg-[#141513] dark:text-[#9D9E96]"
+                      className="rounded-lg bg-[#F7F5FA] px-2.5 py-1 text-xs text-[#5E516E] dark:bg-[#18131E] dark:text-[#C4B9D2]"
                     >
                       #{t}
                     </span>
@@ -406,7 +406,7 @@ export default function ShareProblem() {
           <button
             type="button"
             onClick={handlePreviewToggle}
-            className="inline-flex items-center justify-center gap-2 rounded-[10px] border border-[#EAE9E4] bg-[#FFFFFF] px-5 py-3 text-sm font-medium text-[#20211F] transition-colors hover:bg-[#FAF9F6] dark:border-[#2B2C27] dark:bg-[#1C1D1A] dark:text-[#F2F1EC] dark:hover:bg-[#252622]"
+            className="inline-flex items-center justify-center gap-2 rounded-[10px] border border-[#E2DCEB] bg-[#FFFFFF] px-5 py-3 text-sm font-medium text-[#30263A] transition-colors hover:bg-[#F7F5FA] dark:border-[#382D44] dark:bg-[#221B2B] dark:text-[#F7F5FA] dark:hover:bg-[#30263A]"
           >
             <Eye className="h-4 w-4" />
             <span>{showPreview ? 'Hide Preview' : 'Preview Before Publishing'}</span>
@@ -414,7 +414,7 @@ export default function ShareProblem() {
 
           <button
             type="submit"
-            className="inline-flex items-center justify-center rounded-[10px] bg-[#687B63] px-7 py-3 text-sm font-medium text-[#FFFFFF] transition-colors hover:bg-[#576852] dark:bg-[#82997B] dark:text-[#141513] dark:hover:bg-[#93AA8C]"
+            className="inline-flex items-center justify-center rounded-[10px] bg-[#30263A] px-7 py-3 text-sm font-semibold text-[#FFFFFF] transition-colors hover:bg-[#463854] dark:bg-[#B5A3CC] dark:text-[#18131E] dark:hover:bg-[#C6B6DA]"
           >
             Publish Anonymously
           </button>

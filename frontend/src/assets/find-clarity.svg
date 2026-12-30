@@ -1,13 +1,49 @@
-<svg viewBox="0 0 480 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Anonymous person finding clarity by morning window light">
-  <rect width="480" height="320" fill="#F5F3EE" />
-  <!-- Soft window arch -->
-  <path d="M160 248V122C160 77.8172 195.817 42 240 42C284.183 42 320 77.8172 320 122V248H160Z" fill="#E7ECE2" stroke="#C8D2C3" stroke-width="1.5" />
-  <!-- Horizon & calm sun -->
-  <circle cx="240" cy="116" r="24" fill="#FFFFFF" stroke="#4E6249" stroke-width="1.5" />
-  <path d="M161 186C190 174 220 174 240 182C260 190 290 188 319 178" stroke="#4E6249" stroke-width="1.4" stroke-linecap="round" />
-  <!-- Anonymous back-turned figure silhouette -->
-  <circle cx="240" cy="166" r="20" fill="#1D1E1C" />
-  <path d="M196 248C198 214 214 196 240 196C266 196 282 214 284 248H196Z" fill="#1D1E1C" />
-  <!-- Ground hairline -->
-  <path d="M72 248H408" stroke="#D9D7CE" stroke-width="1.5" stroke-linecap="round" />
+<svg viewBox="0 0 480 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Calm person looking out a bedroom window at lavender dawn">
+  <!-- Solid deep plum room wall -->
+  <rect width="480" height="360" fill="#30263A" />
+
+  <!-- Solid layered lavender sky inside window -->
+  <rect x="108" y="42" width="264" height="194" rx="10" fill="#5E4D73" />
+  <rect x="108" y="108" width="264" height="128" fill="#88769F" />
+  <rect x="108" y="168" width="264" height="68" fill="#EAE5F0" />
+
+  <!-- Solid rising morning sun disc -->
+  <circle cx="240" cy="184" r="34" fill="#F7F5FA" />
+
+  <!-- Distant solid hills & rooftops -->
+  <path d="M108 198C152 178 196 184 240 194C284 204 330 176 372 192V236H108V198Z" fill="#463757" />
+  <path d="M108 214C162 204 208 216 254 210C300 204 340 212 372 206V236H108V214Z" fill="#30263A" />
+
+  <!-- Stars in upper sky -->
+  <circle cx="152" cy="74" r="1.8" fill="#F7F5FA" />
+  <circle cx="322" cy="68" r="2" fill="#F7F5FA" />
+  <circle cx="282" cy="90" r="1.4" fill="#EAE5F0" />
+
+  <!-- Window frame & mullions -->
+  <rect x="108" y="42" width="264" height="194" rx="8" stroke="#4D3D5E" stroke-width="8" />
+  <line x1="240" y1="42" x2="240" y2="236" stroke="#4D3D5E" stroke-width="5" />
+  <line x1="108" y1="138" x2="372" y2="138" stroke="#4D3D5E" stroke-width="5" />
+
+  <!-- Curtains -->
+  <path d="M84 36H134C126 112 128 192 138 258H84V36Z" fill="#6D5A82" stroke="#221B2B" stroke-width="2" />
+  <path d="M396 36H346C354 112 352 192 342 258H396V36Z" fill="#6D5A82" stroke="#221B2B" stroke-width="2" />
+
+  <!-- Wooden windowsill -->
+  <rect x="74" y="236" width="332" height="18" rx="4" fill="#6E5342" stroke="#221B2B" stroke-width="2" />
+
+  <!-- Anonymous silhouette looking out in calm clarity -->
+  <circle cx="210" cy="196" r="24" fill="#221B2B" />
+  <path d="M162 292C166 244 184 222 210 222C236 222 254 244 258 292H162Z" fill="#88769F" stroke="#221B2B" stroke-width="2.5" />
+
+  <!-- Warm mug on windowsill -->
+  <rect x="286" y="212" width="24" height="24" rx="4" fill="#F7F5FA" stroke="#221B2B" stroke-width="2" />
+  <path d="M310 218C318 218 318 230 310 230" stroke="#221B2B" stroke-width="2" />
+  <path d="M294 205C292 198 298 194 295 186M302 204C300 198 306 192 303 185" stroke="#F7F5FA" stroke-width="1.8" stroke-linecap="round" />
+
+  <!-- Potted plant -->
+  <path d="M126 218H154L150 236H130L126 218Z" fill="#9E765A" stroke="#221B2B" stroke-width="2" />
+  <path d="M140 218C136 204 126 198 122 194C132 194 138 202 140 218ZM140 218C144 202 154 196 160 192C150 192 142 200 140 218Z" fill="#788E7B" stroke="#221B2B" stroke-width="1.8" />
+
+  <!-- Foreground floor -->
+  <rect y="290" width="480" height="70" fill="#221B2B" />
 </svg>

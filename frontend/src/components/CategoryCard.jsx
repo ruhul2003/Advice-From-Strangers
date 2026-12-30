@@ -36,28 +36,28 @@ export default function CategoryCard({
     <motion.div whileHover={{ y: -3 }} transition={{ duration: 0.2, ease: 'easeOut' }}>
       <Link
         to={`/explore?category=${category.id}`}
-        className="group flex h-full flex-col justify-between rounded-[14px] border border-[#DDDCD4] bg-[#FFFFFF] p-5 shadow-subtle transition-all duration-200 hover:border-[#5B6F56] hover:shadow-elevated dark:border-[#2F312B] dark:bg-[#1C1D1A] dark:hover:border-[#8FA888]"
+        className="group flex h-full flex-col justify-between rounded-[14px] border border-[#E2DCEB] bg-[#FFFFFF] p-5 shadow-subtle transition-all duration-200 hover:border-[#30263A] hover:shadow-elevated dark:border-[#382D44] dark:bg-[#221B2B] dark:hover:border-[#B5A3CC]"
       >
         <div className="flex items-start justify-between gap-3">
-          <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#E7ECE2] text-[#4E6249] transition-colors group-hover:bg-[#5B6F56] group-hover:text-[#FFFFFF] dark:bg-[#272D25] dark:text-[#98B291] dark:group-hover:bg-[#8FA888] dark:group-hover:text-[#141513]">
+          <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#EAE5F0] text-[#30263A] transition-colors group-hover:bg-[#30263A] group-hover:text-[#FFFFFF] dark:bg-[#30263A] dark:text-[#B5A3CC] dark:group-hover:bg-[#B5A3CC] dark:group-hover:text-[#18131E]">
             <Icon className="h-[18px] w-[18px]" strokeWidth={1.85} />
           </div>
           <ArrowUpRight
-            className="h-4 w-4 text-[#5C5E58] transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[#4E6249] dark:text-[#B0B2A9] dark:group-hover:text-[#98B291]"
+            className="h-4 w-4 text-[#5E516E] transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[#30263A] dark:text-[#C4B9D2] dark:group-hover:text-[#B5A3CC]"
             aria-hidden="true"
           />
         </div>
 
         <div className="mt-4">
-          <h3 className="text-[15px] font-semibold tracking-[-0.01em] text-[#1D1E1C] dark:text-[#F4F3EE]">
+          <h3 className="text-base font-semibold tracking-[-0.01em] text-[#30263A] dark:text-[#F7F5FA]">
             {label}
           </h3>
           {showDescription && (
-            <p className="mt-1.5 text-sm leading-relaxed text-[#5C5E58] dark:text-[#B0B2A9]">
+            <p className="mt-1.5 text-[15px] leading-relaxed text-[#5E516E] dark:text-[#C4B9D2]">
               {category.description}
             </p>
           )}
-          <p className="mt-1 text-xs font-medium text-[#5C5E58] dark:text-[#B0B2A9]">
+          <p className="mt-1 text-xs font-medium text-[#5E516E] dark:text-[#C4B9D2]">
             {count} {count === 1 ? 'discussion' : 'discussions'}
           </p>
         </div>

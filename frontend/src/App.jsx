@@ -22,17 +22,17 @@ function ThemedToaster() {
       toastOptions={{
         duration: 3000,
         style: {
-          background: isDark ? '#1C1D1A' : '#FFFFFF',
-          color: isDark ? '#F2F1EC' : '#20211F',
-          border: `1px solid ${isDark ? '#2B2C27' : '#EAE9E4'}`,
+          background: isDark ? '#221B2B' : '#FFFFFF',
+          color: isDark ? '#F7F5FA' : '#30263A',
+          border: `1px solid ${isDark ? '#382D44' : '#E2DCEB'}`,
           borderRadius: '12px',
           fontSize: '13px',
-          boxShadow: '0 8px 24px -6px rgba(32, 33, 31, 0.12)',
+          boxShadow: '0 8px 24px -6px rgba(17, 24, 39, 0.14)',
         },
         success: {
           iconTheme: {
-            primary: isDark ? '#82997B' : '#687B63',
-            secondary: isDark ? '#141513' : '#FFFFFF',
+            primary: isDark ? '#B5A3CC' : '#30263A',
+            secondary: isDark ? '#18131E' : '#FFFFFF',
           },
         },
       }}

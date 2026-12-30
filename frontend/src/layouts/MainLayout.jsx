@@ -11,7 +11,7 @@ export default function MainLayout() {
   }, [pathname]);
 
   return (
-    <div className="flex min-h-screen flex-col bg-[#FAF9F6] text-[#20211F] transition-colors duration-200 dark:bg-[#141513] dark:text-[#F2F1EC]">
+    <div className="flex min-h-screen flex-col bg-[#F7F5FA] text-[#30263A] transition-colors duration-200 dark:bg-[#18131E] dark:text-[#F7F5FA]">
       <Navbar />
       <main className="flex-1">
         <Outlet />

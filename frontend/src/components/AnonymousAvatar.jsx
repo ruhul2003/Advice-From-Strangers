@@ -1,8 +1,8 @@
 const AVATAR_TONES = [
-  { bg: 'bg-[#E7ECE2] dark:bg-[#272D25]', text: 'text-[#465941] dark:text-[#A5BF9E]' },
-  { bg: 'bg-[#F0ECE4] dark:bg-[#2A2620]', text: 'text-[#5A5246] dark:text-[#C5BBA9]' },
-  { bg: 'bg-[#E8ECEE] dark:bg-[#24282A]', text: 'text-[#445259] dark:text-[#A5B6BD]' },
-  { bg: 'bg-[#F3ECE5] dark:bg-[#2C251F]', text: 'text-[#6B533D] dark:text-[#CEB399]' },
+  { bg: 'bg-[#EAE5F0] dark:bg-[#30263A]', text: 'text-[#30263A] dark:text-[#93B4DC]' },
+  { bg: 'bg-[#F3EEE6] dark:bg-[#28221A]', text: 'text-[#7A5424] dark:text-[#B5A3CC]' },
+  { bg: 'bg-[#EBF1F0] dark:bg-[#1B2626]', text: 'text-[#2B5454] dark:text-[#8FBABA]' },
+  { bg: 'bg-[#EFEDF3] dark:bg-[#23202B]', text: 'text-[#4B3F6B] dark:text-[#B4A7D6]' },
 ];
 
 export default function AnonymousAvatar({ alias = 'Anonymous', size = 'md' }) {
@@ -22,7 +22,7 @@ export default function AnonymousAvatar({ alias = 'Anonymous', size = 'md' }) {
   return (
     <span
       aria-hidden="true"
-      className={`inline-flex shrink-0 items-center justify-center rounded-full border border-[#EAE9E4] font-medium tracking-tight dark:border-[#2B2C27] ${tone.bg} ${tone.text} ${sizeClasses}`}
+      className={`inline-flex shrink-0 items-center justify-center rounded-full border border-[#E2DCEB] font-medium tracking-tight dark:border-[#382D44] ${tone.bg} ${tone.text} ${sizeClasses}`}
     >
       {digits ? `#${label}` : label}
     </span>

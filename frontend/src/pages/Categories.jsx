@@ -17,15 +17,15 @@ export default function Categories() {
   }, [discussions]);
 
   return (
-    <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
+    <div className="w-full px-4 py-12 sm:px-8 sm:py-16 lg:px-14 xl:px-20">
       <div className="max-w-2xl">
-        <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#4E6249] dark:text-[#98B291]">
+        <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#88769F] dark:text-[#B5A3CC]">
           Topics & Spaces
         </p>
-        <h1 className="mt-2 font-serif text-3xl font-medium tracking-[-0.015em] text-[#1D1E1C] dark:text-[#F4F3EE] sm:text-4xl">
+        <h1 className="mt-2 font-serif text-3xl font-semibold tracking-[-0.015em] text-[#30263A] dark:text-[#F7F5FA] sm:text-4xl">
           Every situation has a place.
         </h1>
-        <p className="mt-3 text-base leading-relaxed text-[#5C5E58] dark:text-[#B0B2A9]">
+        <p className="mt-3 text-base leading-relaxed text-[#5E516E] dark:text-[#C4B9D2]">
           Choose a topic to read how others are navigating similar crossroads, or start a
           conversation of your own.
         </p>
@@ -42,19 +42,19 @@ export default function Categories() {
         ))}
       </div>
 
-      <div className="mt-12 flex flex-col items-start justify-between gap-4 rounded-2xl border border-[#DDDCD4] bg-[#FFFFFF] p-6 shadow-subtle dark:border-[#2F312B] dark:bg-[#1C1D1A] sm:flex-row sm:items-center sm:p-8">
+      <div className="mt-12 flex flex-col items-start justify-between gap-4 rounded-2xl border border-[#E2DCEB] bg-[#FFFFFF] p-6 shadow-subtle dark:border-[#382D44] dark:bg-[#221B2B] sm:flex-row sm:items-center sm:p-8">
         <div>
-          <h2 className="font-serif text-xl font-medium text-[#1D1E1C] dark:text-[#F4F3EE]">
+          <h2 className="font-serif text-xl font-semibold text-[#30263A] dark:text-[#F7F5FA]">
             Not sure where your question fits?
           </h2>
-          <p className="mt-1 text-sm text-[#5C5E58] dark:text-[#B0B2A9]">
+          <p className="mt-1 text-sm text-[#5E516E] dark:text-[#C4B9D2]">
             Pick the closest space and share what&apos;s on your mind—strangers will meet you
             there.
           </p>
         </div>
         <Link
           to="/share"
-          className="inline-flex shrink-0 items-center gap-2 rounded-[10px] bg-[#4E6249] px-5 py-2.5 text-sm font-semibold text-[#FFFFFF] transition-colors hover:bg-[#3F503B] dark:bg-[#8FA888] dark:text-[#141513] dark:hover:bg-[#A3BA9C]"
+          className="inline-flex shrink-0 items-center gap-2 rounded-[10px] bg-[#30263A] px-5 py-2.5 text-sm font-semibold text-[#FFFFFF] transition-colors hover:bg-[#463854] dark:bg-[#B5A3CC] dark:text-[#18131E] dark:hover:bg-[#C6B6DA]"
         >
           <span>Share Your Problem</span>
           <ArrowRight className="h-4 w-4" />

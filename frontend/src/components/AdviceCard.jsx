@@ -42,10 +42,10 @@ export default function AdviceCard({
 
   return (
     <article
-      className={`rounded-[14px] border bg-[#FFFFFF] p-5 shadow-subtle transition-colors dark:bg-[#1C1D1A] sm:p-6 ${
+      className={`rounded-[14px] border bg-[#FFFFFF] p-5 shadow-subtle transition-colors dark:bg-[#221B2B] sm:p-6 ${
         isMostHelpful
-          ? 'border-[#4E6249]/55 dark:border-[#8FA888]/55'
-          : 'border-[#DDDCD4] dark:border-[#2F312B]'
+          ? 'border-[#30263A]/50 dark:border-[#B5A3CC]/55'
+          : 'border-[#E2DCEB] dark:border-[#382D44]'
       }`}
     >
       <div className="flex flex-wrap items-center justify-between gap-3">
@@ -53,36 +53,36 @@ export default function AdviceCard({
           <AnonymousAvatar alias={response.authorAlias} size="md" />
           <div>
             <div className="flex flex-wrap items-center gap-2">
-              <span className="text-sm font-semibold text-[#1D1E1C] dark:text-[#F4F3EE]">
+              <span className="text-sm font-semibold text-[#30263A] dark:text-[#F7F5FA]">
                 {response.authorAlias}
               </span>
               {response.isLocalUserResponse && (
-                <span className="rounded-full border border-[#DDDCD4] px-2 py-0.5 text-[11px] font-medium text-[#5C5E58] dark:border-[#2F312B] dark:text-[#B0B2A9]">
+                <span className="rounded-full border border-[#E2DCEB] px-2 py-0.5 text-[11px] font-medium text-[#5E516E] dark:border-[#382D44] dark:text-[#C4B9D2]">
                   Your reply · local
                 </span>
               )}
             </div>
-            <p className="text-xs text-[#5C5E58] dark:text-[#B0B2A9]">
+            <p className="text-xs text-[#5E516E] dark:text-[#C4B9D2]">
               {formatRelativeTime(response.createdAt)}
             </p>
           </div>
         </div>
 
         {isMostHelpful && (
-          <span className="inline-flex items-center gap-1.5 rounded-full bg-[#E7ECE2] px-3 py-1 text-xs font-semibold text-[#465941] dark:bg-[#272D25] dark:text-[#A5BF9E]">
+          <span className="inline-flex items-center gap-1.5 rounded-full bg-[#EAE5F0] px-3 py-1 text-xs font-semibold text-[#30263A] dark:bg-[#30263A] dark:text-[#B5A3CC]">
             <Award className="h-3.5 w-3.5" strokeWidth={1.85} />
             Most Helpful
           </span>
         )}
       </div>
 
-      <div className="mt-4 space-y-3 text-[15px] leading-[1.7] text-[#1D1E1C]/90 dark:text-[#F4F3EE]/90">
+      <div className="mt-4 space-y-3 text-base leading-[1.72] text-[#30263A]/90 dark:text-[#F7F5FA]/90">
         {paragraphs.map((para, idx) => (
           <p key={idx}>{para}</p>
         ))}
       </div>
 
-      <div className="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-[#EAE9E4] pt-3.5 dark:border-[#2B2C27]">
+      <div className="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-[#E2DCEB] pt-3.5 dark:border-[#382D44]">
         <div className="flex items-center gap-2">
           <button
             type="button"
@@ -90,8 +90,8 @@ export default function AdviceCard({
             aria-pressed={hasVoted}
             className={`inline-flex items-center gap-1.5 rounded-[10px] border px-3 py-1.5 text-xs font-medium transition-colors ${
               hasVoted
-                ? 'border-[#4E6249]/45 bg-[#E7ECE2] text-[#465941] dark:border-[#8FA888]/45 dark:bg-[#272D25] dark:text-[#A5BF9E]'
-                : 'border-[#DDDCD4] bg-transparent text-[#5C5E58] hover:border-[#C5C4BA] hover:text-[#1D1E1C] dark:border-[#2F312B] dark:text-[#B0B2A9] dark:hover:border-[#42453C] dark:hover:text-[#F4F3EE]'
+                ? 'border-[#30263A]/45 bg-[#EAE5F0] text-[#30263A] dark:border-[#B5A3CC]/45 dark:bg-[#30263A] dark:text-[#B5A3CC]'
+                : 'border-[#E2DCEB] bg-transparent text-[#5E516E] hover:border-[#C5B9D4] hover:text-[#30263A] dark:border-[#382D44] dark:text-[#C4B9D2] dark:hover:border-[#4F4060] dark:hover:text-[#F7F5FA]'
             }`}
           >
             <ThumbsUp className="h-3.5 w-3.5" strokeWidth={1.85} />
@@ -105,7 +105,7 @@ export default function AdviceCard({
               setIsReplying((prev) => !prev);
               setReplyError('');
             }}
-            className="inline-flex items-center gap-1.5 rounded-[10px] px-2.5 py-1.5 text-xs font-medium text-[#5C5E58] transition-colors hover:bg-[#FAF9F6] hover:text-[#1D1E1C] dark:text-[#B0B2A9] dark:hover:bg-[#242521] dark:hover:text-[#F4F3EE]"
+            className="inline-flex items-center gap-1.5 rounded-[10px] px-2.5 py-1.5 text-xs font-medium text-[#5E516E] transition-colors hover:bg-[#F7F5FA] hover:text-[#30263A] dark:text-[#C4B9D2] dark:hover:bg-[#30263A] dark:hover:text-[#F7F5FA]"
           >
             <CornerDownRight className="h-3.5 w-3.5" strokeWidth={1.85} />
             <span>Reply</span>
@@ -118,8 +118,8 @@ export default function AdviceCard({
           onClick={() => onRequestReport(response.id, 'response')}
           className={`inline-flex items-center gap-1 rounded-lg px-2 py-1 text-xs transition-colors ${
             isReported
-              ? 'cursor-default text-[#C98A3F]'
-              : 'text-[#5C5E58] hover:text-[#C98A3F] dark:text-[#B0B2A9] dark:hover:text-[#E0A862]'
+              ? 'cursor-default text-[#88769F] dark:text-[#B5A3CC]'
+              : 'text-[#5E516E] hover:text-[#88769F] dark:text-[#C4B9D2] dark:hover:text-[#B5A3CC]'
           }`}
         >
           <Flag className="h-3 w-3" strokeWidth={1.75} />
@@ -130,7 +130,7 @@ export default function AdviceCard({
       {isReplying && (
         <form
           onSubmit={handleReplySubmit}
-          className="mt-4 rounded-xl border border-[#EAE9E4] bg-[#FAF9F6] p-4 dark:border-[#2B2C27] dark:bg-[#141513]"
+          className="mt-4 rounded-xl border border-[#E2DCEB] bg-[#F7F5FA] p-4 dark:border-[#382D44] dark:bg-[#18131E]"
         >
           <label htmlFor={`reply-${response.id}`} className="sr-only">
             Write a reply to {response.authorAlias}
@@ -145,26 +145,26 @@ export default function AdviceCard({
               if (replyError) setReplyError('');
             }}
             placeholder={`Add a thoughtful follow-up as ${sessionAlias}...`}
-            className="w-full resize-y rounded-lg border border-[#EAE9E4] bg-[#FFFFFF] p-3 text-sm text-[#20211F] placeholder-[#777873] focus:border-[#687B63] focus:outline-none dark:border-[#2B2C27] dark:bg-[#1C1D1A] dark:text-[#F2F1EC] dark:placeholder-[#9D9E96] dark:focus:border-[#82997B]"
+            className="w-full resize-y rounded-lg border border-[#E2DCEB] bg-[#FFFFFF] p-3 text-sm text-[#30263A] placeholder-[#5E516E] focus:border-[#30263A] focus:outline-none dark:border-[#382D44] dark:bg-[#221B2B] dark:text-[#F7F5FA] dark:placeholder-[#C4B9D2] dark:focus:border-[#B5A3CC]"
           />
           {replyError && (
-            <p className="mt-1.5 text-xs text-[#D69B54]">{replyError}</p>
+            <p className="mt-1.5 text-xs text-[#88769F] dark:text-[#B5A3CC]">{replyError}</p>
           )}
           <div className="mt-3 flex flex-wrap items-center justify-between gap-2">
-            <span className="text-xs text-[#777873] dark:text-[#9D9E96]">
+            <span className="text-xs text-[#5E516E] dark:text-[#C4B9D2]">
               Posting anonymously as {sessionAlias}
             </span>
             <div className="flex items-center gap-2">
               <button
                 type="button"
                 onClick={() => setIsReplying(false)}
-                className="rounded-[10px] px-3 py-1.5 text-xs font-medium text-[#777873] hover:text-[#20211F] dark:text-[#9D9E96] dark:hover:text-[#F2F1EC]"
+                className="rounded-[10px] px-3 py-1.5 text-xs font-medium text-[#5E516E] hover:text-[#30263A] dark:text-[#C4B9D2] dark:hover:text-[#F7F5FA]"
               >
                 Cancel
               </button>
               <button
                 type="submit"
-                className="rounded-[10px] bg-[#687B63] px-3.5 py-1.5 text-xs font-medium text-[#FFFFFF] transition-colors hover:bg-[#576852] dark:bg-[#82997B] dark:text-[#141513] dark:hover:bg-[#93AA8C]"
+                className="rounded-[10px] bg-[#30263A] px-3.5 py-1.5 text-xs font-semibold text-[#FFFFFF] transition-colors hover:bg-[#463854] dark:bg-[#B5A3CC] dark:text-[#18131E] dark:hover:bg-[#C6B6DA]"
               >
                 Post Reply
               </button>
@@ -174,19 +174,19 @@ export default function AdviceCard({
       )}
 
       {Array.isArray(response.replies) && response.replies.length > 0 && (
-        <div className="mt-4 space-y-3 border-l-2 border-[#EAE9E4] pl-4 dark:border-[#2B2C27]">
+        <div className="mt-4 space-y-3 border-l-2 border-[#E2DCEB] pl-4 dark:border-[#382D44]">
           {response.replies.map((reply) => (
             <div key={reply.id} className="pt-1">
               <div className="flex items-center gap-2">
                 <AnonymousAvatar alias={reply.authorAlias} size="sm" />
-                <span className="text-xs font-medium text-[#20211F] dark:text-[#F2F1EC]">
+                <span className="text-xs font-medium text-[#30263A] dark:text-[#F7F5FA]">
                   {reply.authorAlias}
                 </span>
-                <span className="text-xs text-[#777873] dark:text-[#9D9E96]">
+                <span className="text-xs text-[#5E516E] dark:text-[#C4B9D2]">
                   · {formatRelativeTime(reply.createdAt)}
                 </span>
               </div>
-              <p className="mt-1.5 text-sm leading-relaxed text-[#20211F]/85 dark:text-[#F2F1EC]/85">
+              <p className="mt-1.5 text-sm leading-relaxed text-[#30263A]/85 dark:text-[#F7F5FA]/85">
                 {reply.text}
               </p>
             </div>

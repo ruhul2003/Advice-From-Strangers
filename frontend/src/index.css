@@ -5,29 +5,42 @@
 @layer base {
   html {
     scroll-behavior: smooth;
-    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    font-family: 'IBM Plex Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 16.5px;
     overflow-x: hidden;
   }
 
+  @media (min-width: 768px) {
+    html {
+      font-size: 17.5px;
+    }
+  }
+
+  @media (min-width: 1280px) {
+    html {
+      font-size: 18px;
+    }
+  }
+
   body {
-    background-color: #FAF9F6;
-    color: #20211F;
+    background-color: #F7F5FA;
+    color: #30263A;
     line-height: 1.6;
     overflow-x: hidden;
   }
 
   html.dark body {
-    background-color: #141513;
-    color: #F2F1EC;
+    background-color: #18131E;
+    color: #F7F5FA;
   }
 
   *:focus-visible {
-    outline: 2px solid #687B63;
+    outline: 2px solid #30263A;
     outline-offset: 2px;
   }
 
   html.dark *:focus-visible {
-    outline-color: #82997B;
+    outline-color: #B5A3CC;
   }
 }
 
@@ -37,7 +50,6 @@
   }
 }
 
-/* Subtle custom scrollbar for editorial feel */
 ::-webkit-scrollbar {
   width: 8px;
   height: 8px;
@@ -48,10 +60,10 @@
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #D6D5CE;
+  background: #CEC4DC;
   border-radius: 9999px;
 }
 
 html.dark ::-webkit-scrollbar-thumb {
-  background: #33352E;
+  background: #443753;
 }

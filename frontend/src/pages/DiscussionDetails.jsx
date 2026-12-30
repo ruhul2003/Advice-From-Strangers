@@ -98,7 +98,7 @@ export default function DiscussionDetails() {
           action={
             <Link
               to="/explore"
-              className="rounded-[10px] bg-[#687B63] px-5 py-2.5 text-sm font-medium text-[#FFFFFF] dark:bg-[#82997B] dark:text-[#141513]"
+              className="rounded-[10px] bg-[#30263A] px-5 py-2.5 text-sm font-semibold text-[#FFFFFF] transition-colors hover:bg-[#463854] dark:bg-[#B5A3CC] dark:text-[#18131E]"
             >
               Back to Explore
             </Link>
@@ -158,27 +158,27 @@ export default function DiscussionDetails() {
   };
 
   return (
-    <div className="mx-auto max-w-3xl px-4 py-10 sm:px-6 sm:py-14 lg:px-8">
+    <div className="mx-auto max-w-5xl px-4 py-10 sm:px-8 sm:py-14 lg:px-12">
       {/* Back navigation */}
       <Link
         to="/explore"
-        className="inline-flex items-center gap-1.5 text-sm font-medium text-[#777873] transition-colors hover:text-[#20211F] dark:text-[#9D9E96] dark:hover:text-[#F2F1EC]"
+        className="inline-flex items-center gap-1.5 text-sm font-medium text-[#5E516E] transition-colors hover:text-[#30263A] dark:text-[#C4B9D2] dark:hover:text-[#F7F5FA]"
       >
         <ArrowLeft className="h-4 w-4" />
         <span>Back to Explore</span>
       </Link>
 
       {/* Question Header */}
-      <article className="mt-6 rounded-2xl border border-[#EAE9E4] bg-[#FFFFFF] p-6 shadow-subtle dark:border-[#2B2C27] dark:bg-[#1C1D1A] sm:p-8 lg:p-10">
+      <article className="mt-6 rounded-2xl border border-[#E2DCEB] bg-[#FFFFFF] p-6 shadow-subtle dark:border-[#382D44] dark:bg-[#221B2B] sm:p-8 lg:p-10">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="flex flex-wrap items-center gap-2">
             <Link
               to={`/explore?category=${discussion.category}`}
-              className="rounded-full bg-[#EEF1EA] px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.08em] text-[#556750] transition-colors hover:bg-[#E2E7DC] dark:bg-[#242922] dark:text-[#9DB496]"
+              className="rounded-full bg-[#EAE5F0] px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.08em] text-[#30263A] transition-colors hover:bg-[#DFD7EA] dark:bg-[#30263A] dark:text-[#B5A3CC]"
             >
               {category?.name || discussion.category}
             </Link>
-            <span className="rounded-full border border-[#EAE9E4] px-2.5 py-0.5 text-[11px] font-medium text-[#777873] dark:border-[#2B2C27] dark:text-[#9D9E96]">
+            <span className="rounded-full border border-[#E2DCEB] px-2.5 py-0.5 text-[11px] font-medium text-[#5E516E] dark:border-[#382D44] dark:text-[#C4B9D2]">
               {discussion.isLocalUserPost ? 'Your story · saved locally' : 'Sample story'}
             </span>
           </div>
@@ -191,8 +191,8 @@ export default function DiscussionDetails() {
               aria-label={isBookmarked ? 'Remove bookmark' : 'Bookmark discussion'}
               className={`inline-flex items-center gap-1.5 rounded-[10px] border px-3 py-1.5 text-xs font-medium transition-colors ${
                 isBookmarked
-                  ? 'border-[#687B63]/40 bg-[#EEF1EA] text-[#556750] dark:border-[#82997B]/40 dark:bg-[#242922] dark:text-[#9DB496]'
-                  : 'border-[#EAE9E4] text-[#777873] hover:text-[#20211F] dark:border-[#2B2C27] dark:text-[#9D9E96] dark:hover:text-[#F2F1EC]'
+                  ? 'border-[#30263A]/45 bg-[#EAE5F0] text-[#30263A] dark:border-[#B5A3CC]/45 dark:bg-[#30263A] dark:text-[#B5A3CC]'
+                  : 'border-[#E2DCEB] text-[#5E516E] hover:text-[#30263A] dark:border-[#382D44] dark:text-[#C4B9D2] dark:hover:text-[#F7F5FA]'
               }`}
             >
               <Bookmark
@@ -206,7 +206,7 @@ export default function DiscussionDetails() {
               type="button"
               onClick={handleShare}
               aria-label="Share discussion link"
-              className="inline-flex items-center gap-1.5 rounded-[10px] border border-[#EAE9E4] px-3 py-1.5 text-xs font-medium text-[#777873] transition-colors hover:text-[#20211F] dark:border-[#2B2C27] dark:text-[#9D9E96] dark:hover:text-[#F2F1EC]"
+              className="inline-flex items-center gap-1.5 rounded-[10px] border border-[#E2DCEB] px-3 py-1.5 text-xs font-medium text-[#5E516E] transition-colors hover:text-[#30263A] dark:border-[#382D44] dark:text-[#C4B9D2] dark:hover:text-[#F7F5FA]"
             >
               <Share2 className="h-3.5 w-3.5" />
               <span className="hidden sm:inline">Share</span>
@@ -214,12 +214,12 @@ export default function DiscussionDetails() {
           </div>
         </div>
 
-        <h1 className="mt-5 font-serif text-2xl font-medium leading-[1.25] tracking-[-0.015em] text-[#20211F] dark:text-[#F2F1EC] sm:text-[34px]">
+        <h1 className="mt-5 font-serif text-3xl font-semibold leading-[1.25] tracking-[-0.015em] text-[#30263A] dark:text-[#F7F5FA] sm:text-4xl">
           {discussion.title}
         </h1>
 
-        <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1.5 text-xs text-[#5C5E58] dark:text-[#B0B2A9]">
-          <span className="font-semibold text-[#1D1E1C] dark:text-[#F4F3EE]">
+        <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1.5 text-xs text-[#5E516E] dark:text-[#C4B9D2]">
+          <span className="font-semibold text-[#30263A] dark:text-[#F7F5FA]">
             {discussion.authorAlias}
           </span>
           <span aria-hidden="true">·</span>
@@ -230,12 +230,12 @@ export default function DiscussionDetails() {
           <span>{estimateReadingTime(discussion.description)}</span>
           <span aria-hidden="true">·</span>
           <span className="inline-flex items-center gap-1">
-            <Eye className="h-3.5 w-3.5 text-[#4E6249] dark:text-[#98B291]" />
+            <Eye className="h-3.5 w-3.5 text-[#30263A] dark:text-[#B5A3CC]" />
             {discussion.views} views
           </span>
         </div>
 
-        <div className="mt-7 space-y-4 text-[16px] leading-[1.78] text-[#20211F]/90 dark:text-[#F2F1EC]/90">
+        <div className="mt-7 space-y-4 text-[17px] leading-[1.78] text-[#30263A]/90 dark:text-[#F7F5FA]/90">
           {paragraphs.map((para, idx) => (
             <p key={idx}>{para}</p>
           ))}
@@ -247,7 +247,7 @@ export default function DiscussionDetails() {
               <Link
                 key={tag}
                 to={`/explore?q=${encodeURIComponent(tag)}`}
-                className="rounded-lg bg-[#FAF9F6] px-2.5 py-1 text-xs text-[#777873] transition-colors hover:bg-[#EEF1EA] hover:text-[#20211F] dark:bg-[#141513] dark:text-[#9D9E96] dark:hover:bg-[#242922] dark:hover:text-[#F2F1EC]"
+                className="rounded-lg bg-[#F7F5FA] px-2.5 py-1 text-xs text-[#5E516E] transition-colors hover:bg-[#EAE5F0] hover:text-[#30263A] dark:bg-[#18131E] dark:text-[#C4B9D2] dark:hover:bg-[#30263A] dark:hover:text-[#B5A3CC]"
               >
                 #{tag}
               </Link>
@@ -255,15 +255,15 @@ export default function DiscussionDetails() {
           </div>
         )}
 
-        <div className="mt-7 flex flex-wrap items-center justify-between gap-3 border-t border-[#EAE9E4] pt-5 dark:border-[#2B2C27]">
+        <div className="mt-7 flex flex-wrap items-center justify-between gap-3 border-t border-[#E2DCEB] pt-5 dark:border-[#382D44]">
           <button
             type="button"
             onClick={() => toggleDiscussionHelpful(discussion.id)}
             aria-pressed={hasVoted}
             className={`inline-flex items-center gap-2 rounded-[10px] border px-3.5 py-2 text-xs font-medium transition-colors ${
               hasVoted
-                ? 'border-[#687B63]/40 bg-[#EEF1EA] text-[#556750] dark:border-[#82997B]/40 dark:bg-[#242922] dark:text-[#9DB496]'
-                : 'border-[#EAE9E4] text-[#777873] hover:text-[#20211F] dark:border-[#2B2C27] dark:text-[#9D9E96] dark:hover:text-[#F2F1EC]'
+                ? 'border-[#30263A]/45 bg-[#EAE5F0] text-[#30263A] dark:border-[#B5A3CC]/45 dark:bg-[#30263A] dark:text-[#B5A3CC]'
+                : 'border-[#E2DCEB] text-[#5E516E] hover:text-[#30263A] dark:border-[#382D44] dark:text-[#C4B9D2] dark:hover:text-[#F7F5FA]'
             }`}
           >
             <Heart className="h-3.5 w-3.5" fill={hasVoted ? 'currentColor' : 'none'} />
@@ -275,7 +275,7 @@ export default function DiscussionDetails() {
               <button
                 type="button"
                 onClick={() => setDeleteModalOpen(true)}
-                className="inline-flex items-center gap-1.5 rounded-[10px] border border-[#EAE9E4] px-3 py-1.5 text-xs font-medium text-[#B85C4F] transition-colors hover:bg-[#FDF4F2] dark:border-[#2B2C27] dark:hover:bg-[#2B1B19]"
+                className="inline-flex items-center gap-1.5 rounded-[10px] border border-[#E2DCEB] px-3 py-1.5 text-xs font-medium text-[#B84A3E] transition-colors hover:bg-[#FDF4F2] dark:border-[#382D44] dark:hover:bg-[#2B1B19]"
               >
                 <Trash2 className="h-3.5 w-3.5" />
                 <span>Delete story</span>
@@ -288,8 +288,8 @@ export default function DiscussionDetails() {
               onClick={() => setReportTarget({ id: discussion.id, type: 'story' })}
               className={`inline-flex items-center gap-1.5 text-xs transition-colors ${
                 isReported
-                  ? 'cursor-default text-[#D69B54]'
-                  : 'text-[#777873] hover:text-[#D69B54] dark:text-[#9D9E96] dark:hover:text-[#E0A862]'
+                  ? 'cursor-default text-[#88769F] dark:text-[#B5A3CC]'
+                  : 'text-[#5E516E] hover:text-[#88769F] dark:text-[#C4B9D2] dark:hover:text-[#B5A3CC]'
               }`}
             >
               <Flag className="h-3.5 w-3.5" />
@@ -300,18 +300,18 @@ export default function DiscussionDetails() {
       </article>
 
       {/* Write Your Advice */}
-      <section className="mt-10 rounded-2xl border border-[#EAE9E4] bg-[#FFFFFF] p-6 dark:border-[#2B2C27] dark:bg-[#1C1D1A] sm:p-7">
+      <section className="mt-10 rounded-2xl border border-[#E2DCEB] bg-[#FFFFFF] p-6 shadow-subtle dark:border-[#382D44] dark:bg-[#221B2B] sm:p-7">
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <h2 className="font-serif text-xl font-medium text-[#20211F] dark:text-[#F2F1EC]">
+          <h2 className="font-serif text-xl font-semibold text-[#30263A] dark:text-[#F7F5FA]">
             Offer your perspective
           </h2>
-          <span className="inline-flex items-center gap-1.5 text-xs text-[#687B63] dark:text-[#82997B]">
+          <span className="inline-flex items-center gap-1.5 text-xs font-medium text-[#30263A] dark:text-[#B5A3CC]">
             <ShieldCheck className="h-3.5 w-3.5" />
             Posting as {sessionAlias}
           </span>
         </div>
 
-        <p className="mt-1.5 text-xs text-[#777873] dark:text-[#9D9E96]">
+        <p className="mt-1.5 text-xs text-[#5E516E] dark:text-[#C4B9D2]">
           Be kind. Be honest. Remember there&apos;s a real person behind every story.
         </p>
 
@@ -329,21 +329,21 @@ export default function DiscussionDetails() {
               if (adviceError) setAdviceError('');
             }}
             placeholder="Share your thoughts. Someone might really need to hear them..."
-            className="w-full resize-y rounded-xl border border-[#EAE9E4] bg-[#FAF9F6] p-4 text-[15px] leading-relaxed text-[#20211F] placeholder-[#777873] transition-colors focus:border-[#687B63] focus:bg-[#FFFFFF] focus:outline-none dark:border-[#2B2C27] dark:bg-[#141513] dark:text-[#F2F1EC] dark:placeholder-[#9D9E96] dark:focus:border-[#82997B] dark:focus:bg-[#1C1D1A]"
+            className="w-full resize-y rounded-xl border border-[#E2DCEB] bg-[#F7F5FA] p-4 text-[15px] leading-relaxed text-[#30263A] placeholder-[#5E516E] transition-colors focus:border-[#30263A] focus:bg-[#FFFFFF] focus:outline-none dark:border-[#382D44] dark:bg-[#18131E] dark:text-[#F7F5FA] dark:placeholder-[#C4B9D2] dark:focus:border-[#B5A3CC] dark:focus:bg-[#221B2B]"
           />
 
           {adviceError && (
-            <p className="mt-2 text-xs font-medium text-[#D69B54]">{adviceError}</p>
+            <p className="mt-2 text-xs font-medium text-[#88769F] dark:text-[#B5A3CC]">{adviceError}</p>
           )}
 
           <div className="mt-3 flex flex-wrap items-center justify-between gap-3">
-            <span className="text-xs tabular-nums text-[#777873] dark:text-[#9D9E96]">
+            <span className="text-xs tabular-nums text-[#5E516E] dark:text-[#C4B9D2]">
               {adviceText.length} / 2000 characters
             </span>
 
             <button
               type="submit"
-              className="rounded-[10px] bg-[#687B63] px-5 py-2.5 text-sm font-medium text-[#FFFFFF] transition-colors hover:bg-[#576852] dark:bg-[#82997B] dark:text-[#141513] dark:hover:bg-[#93AA8C]"
+              className="rounded-[10px] bg-[#30263A] px-5 py-2.5 text-sm font-semibold text-[#FFFFFF] transition-colors hover:bg-[#463854] dark:bg-[#B5A3CC] dark:text-[#18131E] dark:hover:bg-[#C6B6DA]"
             >
               Submit Advice
             </button>
@@ -355,10 +355,10 @@ export default function DiscussionDetails() {
       <section className="mt-10">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
-            <h2 className="font-serif text-2xl font-medium text-[#20211F] dark:text-[#F2F1EC]">
+            <h2 className="font-serif text-2xl font-semibold text-[#30263A] dark:text-[#F7F5FA]">
               Perspectives from the community
             </h2>
-            <p className="mt-1 text-xs text-[#777873] dark:text-[#9D9E96]">
+            <p className="mt-1 text-xs text-[#5E516E] dark:text-[#C4B9D2]">
               {totalResponses} {totalResponses === 1 ? 'response' : 'responses'} shared
             </p>
           </div>
@@ -367,7 +367,7 @@ export default function DiscussionDetails() {
             <div className="flex items-center gap-2">
               <label
                 htmlFor="sort-responses"
-                className="text-xs text-[#777873] dark:text-[#9D9E96]"
+                className="text-xs text-[#5E516E] dark:text-[#C4B9D2]"
               >
                 Sort:
               </label>
@@ -375,7 +375,7 @@ export default function DiscussionDetails() {
                 id="sort-responses"
                 value={sortBy}
                 onChange={(e) => setSortBy(e.target.value)}
-                className="rounded-[10px] border border-[#EAE9E4] bg-[#FFFFFF] px-3 py-1.5 text-xs font-medium text-[#20211F] focus:border-[#687B63] focus:outline-none dark:border-[#2B2C27] dark:bg-[#1C1D1A] dark:text-[#F2F1EC]"
+                className="rounded-[10px] border border-[#E2DCEB] bg-[#FFFFFF] px-3 py-1.5 text-xs font-medium text-[#30263A] focus:border-[#30263A] focus:outline-none dark:border-[#382D44] dark:bg-[#221B2B] dark:text-[#F7F5FA]"
               >
                 <option value="helpful">Most Helpful</option>
                 <option value="newest">Newest First</option>

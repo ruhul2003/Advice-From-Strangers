@@ -176,21 +176,21 @@ export default function Explore() {
     selectedCategory !== 'all' || activeTab !== 'all' || searchQuery.trim() !== '';
 
   return (
-    <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14 lg:px-8">
+    <div className="w-full px-4 py-10 sm:px-8 sm:py-14 lg:px-14 xl:px-20">
       {/* Top section */}
-      <div className="flex flex-col justify-between gap-4 border-b border-[#DDDCD4] pb-8 dark:border-[#2F312B] sm:flex-row sm:items-end">
+      <div className="flex flex-col justify-between gap-4 border-b border-[#E2DCEB] pb-8 dark:border-[#382D44] sm:flex-row sm:items-end">
         <div>
-          <h1 className="font-serif text-3xl font-medium tracking-[-0.015em] text-[#1D1E1C] dark:text-[#F4F3EE] sm:text-4xl">
+          <h1 className="font-serif text-3xl font-semibold tracking-[-0.015em] text-[#30263A] dark:text-[#F7F5FA] sm:text-4xl">
             Explore Stories
           </h1>
-          <p className="mt-2 text-base text-[#5C5E58] dark:text-[#B0B2A9]">
+          <p className="mt-2 text-base text-[#5E516E] dark:text-[#C4B9D2]">
             Real situations. Different perspectives. Anonymous voices.
           </p>
         </div>
 
         <Link
           to="/share"
-          className="inline-flex shrink-0 items-center justify-center gap-2 rounded-[10px] bg-[#4E6249] px-4 py-2.5 text-sm font-semibold text-[#FFFFFF] shadow-subtle transition-colors hover:bg-[#3F503B] dark:bg-[#8FA888] dark:text-[#141513] dark:hover:bg-[#A3BA9C]"
+          className="inline-flex shrink-0 items-center justify-center gap-2 rounded-[10px] bg-[#30263A] px-4 py-2.5 text-sm font-semibold text-[#FFFFFF] shadow-subtle transition-colors hover:bg-[#463854] dark:bg-[#B5A3CC] dark:text-[#18131E] dark:hover:bg-[#C6B6DA]"
         >
           <Plus className="h-4 w-4" />
           <span>Ask a Question</span>
@@ -211,14 +211,14 @@ export default function Explore() {
               Filter by category
             </label>
             <SlidersHorizontal
-              className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[#5C5E58] dark:text-[#B0B2A9]"
+              className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[#5E516E] dark:text-[#C4B9D2]"
               aria-hidden="true"
             />
             <select
               id="category-filter"
               value={selectedCategory}
               onChange={(e) => handleCategoryChange(e.target.value)}
-              className="w-full appearance-none rounded-xl border border-[#DDDCD4] bg-[#FFFFFF] py-2.5 pl-10 pr-8 text-sm text-[#1D1E1C] transition-colors focus:border-[#4E6249] focus:outline-none dark:border-[#2F312B] dark:bg-[#1C1D1A] dark:text-[#F4F3EE] dark:focus:border-[#8FA888]"
+              className="w-full appearance-none rounded-xl border border-[#E2DCEB] bg-[#FFFFFF] py-2.5 pl-10 pr-8 text-sm text-[#30263A] transition-colors focus:border-[#30263A] focus:outline-none dark:border-[#382D44] dark:bg-[#221B2B] dark:text-[#F7F5FA] dark:focus:border-[#B5A3CC]"
             >
               <option value="all">All Categories</option>
               {CATEGORIES.map((cat) => (
@@ -241,7 +241,7 @@ export default function Explore() {
             <button
               type="button"
               onClick={clearAllFilters}
-              className="inline-flex items-center gap-1.5 text-xs font-medium text-[#777873] transition-colors hover:text-[#20211F] dark:text-[#9D9E96] dark:hover:text-[#F2F1EC]"
+              className="inline-flex items-center gap-1.5 text-xs font-medium text-[#5E516E] transition-colors hover:text-[#30263A] dark:text-[#C4B9D2] dark:hover:text-[#F7F5FA]"
             >
               <RotateCcw className="h-3.5 w-3.5" />
               <span>Reset filters</span>
@@ -254,7 +254,7 @@ export default function Explore() {
       <div className="mt-8 grid gap-8 lg:grid-cols-12">
         {/* Feed */}
         <div className="lg:col-span-8">
-          <div className="mb-4 flex items-center justify-between text-xs text-[#777873] dark:text-[#9D9E96]">
+          <div className="mb-4 flex items-center justify-between text-xs text-[#5E516E] dark:text-[#C4B9D2]">
             <span>
               Showing {visibleDiscussions.length} of {filteredDiscussions.length}{' '}
               {filteredDiscussions.length === 1 ? 'story' : 'stories'}
@@ -274,13 +274,13 @@ export default function Explore() {
                   <button
                     type="button"
                     onClick={clearAllFilters}
-                    className="rounded-[10px] border border-[#EAE9E4] bg-[#FFFFFF] px-4 py-2 text-sm font-medium text-[#20211F] transition-colors hover:bg-[#FAF9F6] dark:border-[#2B2C27] dark:bg-[#1C1D1A] dark:text-[#F2F1EC]"
+                    className="rounded-[10px] border border-[#E2DCEB] bg-[#FFFFFF] px-4 py-2 text-sm font-medium text-[#30263A] transition-colors hover:bg-[#F7F5FA] dark:border-[#382D44] dark:bg-[#221B2B] dark:text-[#F7F5FA]"
                   >
                     Clear Filters
                   </button>
                   <Link
                     to="/share"
-                    className="rounded-[10px] bg-[#687B63] px-4 py-2 text-sm font-medium text-[#FFFFFF] transition-colors hover:bg-[#576852] dark:bg-[#82997B] dark:text-[#141513]"
+                    className="rounded-[10px] bg-[#30263A] px-4 py-2 text-sm font-semibold text-[#FFFFFF] transition-colors hover:bg-[#463854] dark:bg-[#B5A3CC] dark:text-[#18131E]"
                   >
                     Share Your Problem
                   </Link>
@@ -300,7 +300,7 @@ export default function Explore() {
                   <button
                     type="button"
                     onClick={() => setVisibleCount((prev) => prev + PAGE_SIZE)}
-                    className="rounded-[10px] border border-[#EAE9E4] bg-[#FFFFFF] px-6 py-2.5 text-sm font-medium text-[#20211F] transition-colors hover:border-[#687B63]/50 hover:bg-[#EEF1EA]/40 dark:border-[#2B2C27] dark:bg-[#1C1D1A] dark:text-[#F2F1EC] dark:hover:border-[#82997B]/50 dark:hover:bg-[#242922]/50"
+                    className="rounded-[10px] border border-[#E2DCEB] bg-[#FFFFFF] px-6 py-2.5 text-sm font-medium text-[#30263A] transition-colors hover:border-[#30263A]/50 hover:bg-[#EAE5F0]/50 dark:border-[#382D44] dark:bg-[#221B2B] dark:text-[#F7F5FA] dark:hover:border-[#B5A3CC]/50 dark:hover:bg-[#30263A]"
                   >
                     Load More Stories ({filteredDiscussions.length - visibleCount} remaining)
                   </button>
@@ -313,8 +313,8 @@ export default function Explore() {
         {/* Right sidebar */}
         <aside className="space-y-6 lg:col-span-4">
           {/* Popular categories */}
-          <div className="rounded-2xl border border-[#EAE9E4] bg-[#FFFFFF] p-5 dark:border-[#2B2C27] dark:bg-[#1C1D1A]">
-            <h2 className="text-xs font-semibold uppercase tracking-[0.12em] text-[#777873] dark:text-[#9D9E96]">
+          <div className="rounded-2xl border border-[#E2DCEB] bg-[#FFFFFF] p-5 shadow-subtle dark:border-[#382D44] dark:bg-[#221B2B]">
+            <h2 className="text-xs font-semibold uppercase tracking-[0.12em] text-[#5E516E] dark:text-[#C4B9D2]">
               Popular Categories
             </h2>
             <ul className="mt-3.5 space-y-1">
@@ -329,12 +329,12 @@ export default function Explore() {
                       }
                       className={`flex w-full items-center justify-between rounded-xl px-3 py-2 text-left text-sm transition-colors ${
                         isSelected
-                          ? 'bg-[#EEF1EA] font-medium text-[#20211F] dark:bg-[#242922] dark:text-[#F2F1EC]'
-                          : 'text-[#20211F]/80 hover:bg-[#FAF9F6] dark:text-[#F2F1EC]/80 dark:hover:bg-[#242521]'
+                          ? 'bg-[#EAE5F0] font-semibold text-[#30263A] dark:bg-[#30263A] dark:text-[#B5A3CC]'
+                          : 'text-[#30263A]/85 hover:bg-[#F7F5FA] dark:text-[#F7F5FA]/85 dark:hover:bg-[#30263A]/60'
                       }`}
                     >
                       <span>{cat.name}</span>
-                      <span className="text-xs text-[#777873] dark:text-[#9D9E96]">
+                      <span className="text-xs text-[#5E516E] dark:text-[#C4B9D2]">
                         {categoryCounts[cat.id] || 0}
                       </span>
                     </button>
@@ -345,24 +345,24 @@ export default function Explore() {
           </div>
 
           {/* Trending discussions compact */}
-          <div className="rounded-2xl border border-[#EAE9E4] bg-[#FFFFFF] p-5 dark:border-[#2B2C27] dark:bg-[#1C1D1A]">
-            <h2 className="text-xs font-semibold uppercase tracking-[0.12em] text-[#777873] dark:text-[#9D9E96]">
+          <div className="rounded-2xl border border-[#E2DCEB] bg-[#FFFFFF] p-5 shadow-subtle dark:border-[#382D44] dark:bg-[#221B2B]">
+            <h2 className="text-xs font-semibold uppercase tracking-[0.12em] text-[#5E516E] dark:text-[#C4B9D2]">
               Resonating Most
             </h2>
-            <ul className="mt-3.5 divide-y divide-[#EAE9E4]/70 dark:divide-[#2B2C27]/70">
+            <ul className="mt-3.5 divide-y divide-[#E2DCEB]/70 dark:divide-[#382D44]/70">
               {sidebarTrending.map((item) => (
                 <li key={item.id} className="py-3 first:pt-0 last:pb-0">
                   <Link
                     to={`/discussion/${item.id}`}
                     className="group block"
                   >
-                    <p className="text-[11px] font-medium uppercase tracking-[0.06em] text-[#687B63] dark:text-[#82997B]">
+                    <p className="text-[11px] font-semibold uppercase tracking-[0.06em] text-[#30263A] dark:text-[#B5A3CC]">
                       {CATEGORY_MAP[item.category]?.name}
                     </p>
-                    <p className="mt-1 line-clamp-2 text-sm font-medium leading-snug text-[#20211F] transition-colors group-hover:text-[#687B63] dark:text-[#F2F1EC] dark:group-hover:text-[#82997B]">
+                    <p className="mt-1 line-clamp-2 text-sm font-medium leading-snug text-[#30263A] transition-colors group-hover:text-[#30263A] dark:text-[#F7F5FA] dark:group-hover:text-[#B5A3CC]">
                       {item.title}
                     </p>
-                    <p className="mt-1.5 inline-flex items-center gap-1 text-xs text-[#777873] dark:text-[#9D9E96]">
+                    <p className="mt-1.5 inline-flex items-center gap-1 text-xs text-[#5E516E] dark:text-[#C4B9D2]">
                       <span>{countTotalResponses(item.responses)} responses</span>
                       <ArrowUpRight className="h-3 w-3 opacity-60" />
                     </p>
@@ -373,24 +373,24 @@ export default function Explore() {
           </div>
 
           {/* Community info card */}
-          <div className="rounded-2xl border border-[#EAE9E4] bg-[#EEF1EA]/55 p-5 dark:border-[#2B2C27] dark:bg-[#242922]/45">
-            <div className="flex items-center gap-2 text-[#556750] dark:text-[#9DB496]">
+          <div className="rounded-2xl border border-[#D5CCE0] bg-[#EAE5F0]/70 p-5 dark:border-[#382D44] dark:bg-[#221B2B]">
+            <div className="flex items-center gap-2 text-[#30263A] dark:text-[#B5A3CC]">
               <Info className="h-4 w-4 shrink-0" />
               <h2 className="text-xs font-semibold uppercase tracking-[0.1em]">
                 About This Space
               </h2>
             </div>
-            <p className="mt-2.5 text-xs leading-relaxed text-[#777873] dark:text-[#9D9E96]">
+            <p className="mt-2.5 text-xs leading-relaxed text-[#5E516E] dark:text-[#C4B9D2]">
               Everyone here is anonymous. Offer the kind of perspective you would appreciate
               receiving yourself: honest, grounded, and kind.
             </p>
-            <p className="mt-2.5 text-[11px] leading-relaxed text-[#777873]/90 dark:text-[#9D9E96]/90">
+            <p className="mt-2.5 text-[11px] leading-relaxed text-[#5E516E]/90 dark:text-[#C4B9D2]/90">
               Note: Initial stories are illustrative sample scenarios. Any stories, replies,
               votes, or bookmarks you add are stored locally in your browser.
             </p>
             <Link
               to="/how-it-works"
-              className="mt-3 inline-block text-xs font-medium text-[#687B63] hover:underline dark:text-[#82997B]"
+              className="mt-3 inline-block text-xs font-semibold text-[#30263A] hover:underline dark:text-[#B5A3CC]"
             >
               Read community guidelines →
             </Link>

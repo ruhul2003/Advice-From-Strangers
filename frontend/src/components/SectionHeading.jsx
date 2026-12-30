@@ -15,15 +15,15 @@ export default function SectionHeading({
     >
       <div className={alignClasses}>
         {eyebrow && (
-          <p className="mb-2 text-xs font-semibold uppercase tracking-[0.14em] text-[#4E6249] dark:text-[#98B291]">
+          <p className="mb-2 text-xs font-semibold uppercase tracking-[0.14em] text-[#88769F] dark:text-[#B5A3CC]">
             {eyebrow}
           </p>
         )}
-        <h2 className="font-serif text-2xl font-medium tracking-[-0.015em] text-[#1D1E1C] dark:text-[#F4F3EE] sm:text-3xl">
+        <h2 className="font-serif text-3xl font-semibold tracking-[-0.015em] text-[#30263A] dark:text-[#F7F5FA] sm:text-4xl">
           {title}
         </h2>
         {description && (
-          <p className="mt-2.5 text-base leading-relaxed text-[#5C5E58] dark:text-[#B0B2A9]">
+          <p className="mt-2.5 text-base leading-relaxed text-[#5E516E] dark:text-[#C4B9D2] sm:text-[17px]">
             {description}
           </p>
         )}

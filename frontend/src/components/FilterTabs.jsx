@@ -16,8 +16,8 @@ export default function FilterTabs({ tabs, activeTab, onChange }) {
             onClick={() => onChange(tab.id)}
             className={`inline-flex items-center gap-1.5 rounded-[10px] px-3.5 py-1.5 text-sm font-medium transition-colors ${
               isActive
-                ? 'bg-[#4E6249] text-[#FFFFFF] dark:bg-[#8FA888] dark:text-[#141513]'
-                : 'border border-[#DDDCD4] bg-[#FFFFFF] text-[#5C5E58] hover:border-[#C5C4BA] hover:text-[#1D1E1C] dark:border-[#2F312B] dark:bg-[#1C1D1A] dark:text-[#B0B2A9] dark:hover:border-[#42453C] dark:hover:text-[#F4F3EE]'
+                ? 'bg-[#30263A] text-[#FFFFFF] dark:bg-[#B5A3CC] dark:text-[#18131E]'
+                : 'border border-[#E2DCEB] bg-[#FFFFFF] text-[#5E516E] hover:border-[#C5B9D4] hover:text-[#30263A] dark:border-[#382D44] dark:bg-[#221B2B] dark:text-[#C4B9D2] dark:hover:border-[#4F4060] dark:hover:text-[#F7F5FA]'
             }`}
           >
             <span>{tab.label}</span>
@@ -25,8 +25,8 @@ export default function FilterTabs({ tabs, activeTab, onChange }) {
               <span
                 className={`text-xs ${
                   isActive
-                    ? 'text-[#E7ECE2] dark:text-[#141513]/80'
-                    : 'text-[#5C5E58]/85 dark:text-[#B0B2A9]/85'
+                    ? 'text-[#EAE5F0] dark:text-[#18131E]/80'
+                    : 'text-[#5E516E]/85 dark:text-[#C4B9D2]/85'
                 }`}
               >
                 {tab.count}
